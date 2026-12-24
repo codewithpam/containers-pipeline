@@ -4,3 +4,15 @@ data/*.db-wal
 data/*.db-shm
 __pycache__/
 *.pyc
+# .NET build & package artifacts
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.userosscrex
+*.sln.docstates
+
+# VS Code / IDE local settings (optional)
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
