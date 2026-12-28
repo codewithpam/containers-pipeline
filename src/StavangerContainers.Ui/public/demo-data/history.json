@@ -1,0 +1,5218 @@
+{
+  "1542": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1542",
+      "fraction": "Bio",
+      "address": "Kjerrbergtunet",
+      "latitude": 58.885732,
+      "longitude": 5.675043,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260914",
+      "readingDate": "2026-09-14",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2352": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2352",
+      "fraction": "Restavfall",
+      "address": "Rosenli-Høgblokker",
+      "latitude": 58.9620775,
+      "longitude": 5.7654117,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20220927",
+      "readingDate": "2022-09-27",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1924": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1924",
+      "fraction": "Bio-næring",
+      "address": "Steinerskolen",
+      "latitude": 58.9382431,
+      "longitude": 5.7341038,
+      "counterRaw": 936,
+      "fillheightRaw": 0,
+      "temperatureRaw": 0,
+      "sourceDateRaw": "20261026",
+      "readingDate": "2026-10-26",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2271": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2271",
+      "fraction": "Bio",
+      "address": "Trelasten Klepp",
+      "latitude": 58.771552,
+      "longitude": 5.6296115,
+      "counterRaw": 397,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260317",
+      "readingDate": "2026-03-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3102": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3102",
+      "fraction": "Papir",
+      "address": "Nøtteveien",
+      "latitude": 58.8483483,
+      "longitude": 5.7543578,
+      "counterRaw": 408,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260323",
+      "readingDate": "2026-03-23",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4335": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4335",
+      "fraction": "Papir",
+      "address": "Nordre Eikeberget",
+      "latitude": 58.9423332,
+      "longitude": 5.7428936,
+      "counterRaw": 266,
+      "fillheightRaw": 1111,
+      "temperatureRaw": 28,
+      "sourceDateRaw": "20230927",
+      "readingDate": "2023-09-27",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3864": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3864",
+      "fraction": "Restavfall",
+      "address": "SiS Studentboliger Bjergsted",
+      "latitude": 58.9758996,
+      "longitude": 5.7172676,
+      "counterRaw": 7,
+      "fillheightRaw": 2179,
+      "temperatureRaw": 13,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1650": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1650",
+      "fraction": "Bio-næring",
+      "address": "Sola Rådhus",
+      "latitude": 58.8882212,
+      "longitude": 5.6469874,
+      "counterRaw": 773,
+      "fillheightRaw": 2179,
+      "temperatureRaw": 11,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3188": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3188",
+      "fraction": "Bio",
+      "address": "Tastarustå-Tastavollen",
+      "latitude": 58.988904,
+      "longitude": 5.6899382,
+      "counterRaw": 136,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260610",
+      "readingDate": "2026-06-10",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1759": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1759",
+      "fraction": "Bio",
+      "address": "Urbania",
+      "latitude": 58.8414988,
+      "longitude": 5.7348575,
+      "counterRaw": 315,
+      "fillheightRaw": 2406,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20261015",
+      "readingDate": "2026-10-15",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3577": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3577",
+      "fraction": "Papir",
+      "address": "Osheia 10 - Kverneland",
+      "latitude": 58.781452,
+      "longitude": 5.7188965,
+      "counterRaw": 468,
+      "fillheightRaw": 2429,
+      "temperatureRaw": 11,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1804": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1804",
+      "fraction": "Restavfall",
+      "address": "Coop Klepp Orre",
+      "latitude": 58.7182653,
+      "longitude": 5.5683283,
+      "counterRaw": 184,
+      "fillheightRaw": 0,
+      "temperatureRaw": 0,
+      "sourceDateRaw": "20240512",
+      "readingDate": "2024-05-12",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "5147": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "5147",
+      "fraction": "Glass/metall",
+      "address": "Stemmenmarka - Olavegen",
+      "latitude": 58.7209587,
+      "longitude": 5.6607461,
+      "counterRaw": 907,
+      "fillheightRaw": 2365,
+      "temperatureRaw": 11,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "162": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "162",
+      "fraction": "Restavfall",
+      "address": "Smedatunet",
+      "latitude": 59.0979952,
+      "longitude": 5.702415,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260323",
+      "readingDate": "2026-03-23",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2727": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2727",
+      "fraction": "Papir",
+      "address": "Jernalderveien 57 SiS",
+      "latitude": 58.9447823,
+      "longitude": 5.6922891,
+      "counterRaw": 0,
+      "fillheightRaw": 2167,
+      "temperatureRaw": 0,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3367": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3367",
+      "fraction": "Papir",
+      "address": "Smedgården",
+      "latitude": 58.9826296,
+      "longitude": 5.6884026,
+      "counterRaw": 7,
+      "fillheightRaw": 1930,
+      "temperatureRaw": 23,
+      "sourceDateRaw": "20241020",
+      "readingDate": "2024-10-20",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2238": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2238",
+      "fraction": "Rest-næring",
+      "address": "Sørbø skole",
+      "latitude": 58.8260913,
+      "longitude": 5.7294119,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260420",
+      "readingDate": "2026-04-20",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2945": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2945",
+      "fraction": "Glass/metall",
+      "address": "Kleppevarden vest - 1",
+      "latitude": 58.7741423,
+      "longitude": 5.6185283,
+      "counterRaw": 7,
+      "fillheightRaw": 2285,
+      "temperatureRaw": 13,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4292": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4292",
+      "fraction": "Restavfall",
+      "address": "Fjellheimveien",
+      "latitude": 59.0019363,
+      "longitude": 5.6564228,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20200907",
+      "readingDate": "2020-09-07",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4649": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4649",
+      "fraction": "Bio",
+      "address": "Serigstadgården",
+      "latitude": 58.7360671,
+      "longitude": 5.6498193,
+      "counterRaw": 192,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260803",
+      "readingDate": "2026-08-03",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3116": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3116",
+      "fraction": "Restavfall",
+      "address": "Frøyerveien",
+      "latitude": 58.8556277,
+      "longitude": 5.7605382,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260426",
+      "readingDate": "2026-04-26",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1487": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1487",
+      "fraction": "Papir",
+      "address": "Prestaskjerstunet-Jåsund 3",
+      "latitude": 58.9544212,
+      "longitude": 5.6069261,
+      "counterRaw": 0,
+      "fillheightRaw": 2431,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260911",
+      "readingDate": "2026-09-11",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "151": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "151",
+      "fraction": "Rest-næring",
+      "address": "Håland Skole Hålandsveien 21",
+      "latitude": 58.8596003,
+      "longitude": 5.5843664,
+      "counterRaw": 87,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260511",
+      "readingDate": "2026-05-11",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2301": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2301",
+      "fraction": "Papir",
+      "address": "Soltun 3",
+      "latitude": 58.9468233,
+      "longitude": 5.7034875,
+      "counterRaw": 684,
+      "fillheightRaw": 2180,
+      "temperatureRaw": 10,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4557": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4557",
+      "fraction": "Restavfall",
+      "address": "Ånundskaret - Ålgård",
+      "latitude": 58.7692951,
+      "longitude": 5.8357172,
+      "counterRaw": 233,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260416",
+      "readingDate": "2026-04-16",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1471": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1471",
+      "fraction": "Restavfall",
+      "address": "Prestaskjerstunet-Jåsund 3",
+      "latitude": 58.9558855,
+      "longitude": 5.6070827,
+      "counterRaw": 5,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20251229",
+      "readingDate": "2025-12-29",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3390": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3390",
+      "fraction": "Restavfall",
+      "address": "Hinna Pluss-1",
+      "latitude": 58.9170909,
+      "longitude": 5.7350286,
+      "counterRaw": 10,
+      "fillheightRaw": 2431,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20261218",
+      "readingDate": "2026-12-18",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1315": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1315",
+      "fraction": "Glass/metall",
+      "address": "Myklebust - Sjøleik",
+      "latitude": 58.9467013,
+      "longitude": 5.573632,
+      "counterRaw": 0,
+      "fillheightRaw": 2410,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20261218",
+      "readingDate": "2026-12-18",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3600": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3600",
+      "fraction": "Restavfall",
+      "address": "Osheia 10 - Kverneland",
+      "latitude": 58.781452,
+      "longitude": 5.7188965,
+      "counterRaw": 999,
+      "fillheightRaw": 2178,
+      "temperatureRaw": 9,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3591": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3591",
+      "fraction": "Papir-næring",
+      "address": "Stokkadalen Barnehager",
+      "latitude": 58.9690988,
+      "longitude": 5.7065181,
+      "counterRaw": 295,
+      "fillheightRaw": 2429,
+      "temperatureRaw": 9,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4873": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4873",
+      "fraction": "Papir",
+      "address": "Sverdrup terrasse",
+      "latitude": 58.9749712,
+      "longitude": 5.7166789,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260803",
+      "readingDate": "2026-08-03",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "958": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "958",
+      "fraction": "Bio",
+      "address": "Hanapiren",
+      "latitude": 58.8558437,
+      "longitude": 5.7492847,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260605",
+      "readingDate": "2026-06-05",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2075": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2075",
+      "fraction": "Glass/metall",
+      "address": "Miljøstasjon Grødem",
+      "latitude": 59.008427,
+      "longitude": 5.6505362,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260422",
+      "readingDate": "2026-04-22",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1410": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1410",
+      "fraction": "Rest-vask",
+      "address": "Vaisenhusgate 2-Storhaug",
+      "latitude": 58.970252,
+      "longitude": 5.7503923,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260713",
+      "readingDate": "2026-07-13",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2434": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2434",
+      "fraction": "Bio-næring",
+      "address": "Maudland Bofellesskap",
+      "latitude": 58.9200321,
+      "longitude": 5.862843,
+      "counterRaw": 523,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260830",
+      "readingDate": "2026-08-30",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4533": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4533",
+      "fraction": "Glass/metall",
+      "address": "Kodlidalen - 2  Ålgård",
+      "latitude": 58.7754936,
+      "longitude": 5.8738441,
+      "counterRaw": 430,
+      "fillheightRaw": 2160,
+      "temperatureRaw": 8,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3745": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3745",
+      "fraction": "Papir",
+      "address": "Skoran1 - Sirevåg",
+      "latitude": 58.5044137,
+      "longitude": 5.8065253,
+      "counterRaw": 169,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20251216",
+      "readingDate": "2025-12-16",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2615": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2615",
+      "fraction": "Papir",
+      "address": "SiS Studentboliger Bjergsted",
+      "latitude": 58.9758996,
+      "longitude": 5.7172676,
+      "counterRaw": 5,
+      "fillheightRaw": 0,
+      "temperatureRaw": 32,
+      "sourceDateRaw": "20250830",
+      "readingDate": "2025-08-30",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2597": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2597",
+      "fraction": "Glass/metall",
+      "address": "Myklebust - Sjøleik",
+      "latitude": 58.9463466,
+      "longitude": 5.5777175,
+      "counterRaw": 1,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260624",
+      "readingDate": "2026-06-24",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2433": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2433",
+      "fraction": "Papir",
+      "address": "Seljehagen",
+      "latitude": 58.8934416,
+      "longitude": 5.726072,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": 18,
+      "sourceDateRaw": "20221014",
+      "readingDate": "2022-10-14",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1704": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1704",
+      "fraction": "Restavfall",
+      "address": "Frøylandsbakken 2",
+      "latitude": 58.7717081,
+      "longitude": 5.7313463,
+      "counterRaw": 867,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20251124",
+      "readingDate": "2025-11-24",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2882": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2882",
+      "fraction": "Papir",
+      "address": "Verven 36 38",
+      "latitude": 58.9731076,
+      "longitude": 5.7497061,
+      "counterRaw": 1,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20240716",
+      "readingDate": "2024-07-16",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1126": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1126",
+      "fraction": "Papir",
+      "address": "Myklebust - Sjøleik",
+      "latitude": 58.9467013,
+      "longitude": 5.573632,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20250203",
+      "readingDate": "2025-02-03",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2672": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2672",
+      "fraction": "Bio",
+      "address": "Eivindsholen 6",
+      "latitude": 58.7245571,
+      "longitude": 5.6668538,
+      "counterRaw": 122,
+      "fillheightRaw": 1660,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20221130",
+      "readingDate": "2022-11-30",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3640": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3640",
+      "fraction": "Glass/metall",
+      "address": "Tjensvoll Terrasse IV stasjon 2",
+      "latitude": 58.9524537,
+      "longitude": 5.7005055,
+      "counterRaw": 434,
+      "fillheightRaw": 2234,
+      "temperatureRaw": 7,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3793": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3793",
+      "fraction": "Rest-næring",
+      "address": "Time Gravplass",
+      "latitude": 58.726727,
+      "longitude": 5.7019349,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20220922",
+      "readingDate": "2022-09-22",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1485": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1485",
+      "fraction": "Glass/metall",
+      "address": "Prestaskjerstunet-Jåsund 3",
+      "latitude": 58.9558855,
+      "longitude": 5.6070827,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20261009",
+      "readingDate": "2026-10-09",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3059": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3059",
+      "fraction": "Papir",
+      "address": "Grasholmen-2",
+      "latitude": 58.9759177,
+      "longitude": 5.7461417,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260422",
+      "readingDate": "2026-04-22",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2960": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2960",
+      "fraction": "Restavfall",
+      "address": "Sandved Vest-2",
+      "latitude": 58.8433367,
+      "longitude": 5.7050815,
+      "counterRaw": 1,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260607",
+      "readingDate": "2026-06-07",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1602": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1602",
+      "fraction": "Papir",
+      "address": "Vaisenhusgate 2-Storhaug",
+      "latitude": 58.9707377,
+      "longitude": 5.7485362,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20261101",
+      "readingDate": "2026-11-01",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1620": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1620",
+      "fraction": "Restavfall",
+      "address": "Skrubbholen -2 Bogali",
+      "latitude": 58.8152968,
+      "longitude": 5.761997,
+      "counterRaw": 402,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260806",
+      "readingDate": "2026-08-06",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3254": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3254",
+      "fraction": "Papir-næring",
+      "address": "Øygard Skole",
+      "latitude": 58.8528887,
+      "longitude": 5.7652281,
+      "counterRaw": 160,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260615",
+      "readingDate": "2026-06-15",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3790": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3790",
+      "fraction": "Glass/metall",
+      "address": "Myklebust - Sjøleik",
+      "latitude": 58.9478797,
+      "longitude": 5.5826615,
+      "counterRaw": 0,
+      "fillheightRaw": 1780,
+      "temperatureRaw": 33,
+      "sourceDateRaw": "20190723",
+      "readingDate": "2019-07-23",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2627": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2627",
+      "fraction": "Rest-næring",
+      "address": "Legevakten - Stavanger",
+      "latitude": 58.9536437,
+      "longitude": 5.7307213,
+      "counterRaw": 381,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20251203",
+      "readingDate": "2025-12-03",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4961": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4961",
+      "fraction": "Restavfall",
+      "address": "Bogafjell Dc",
+      "latitude": 58.8151331,
+      "longitude": 5.7511066,
+      "counterRaw": 992,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260316",
+      "readingDate": "2026-03-16",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2151": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2151",
+      "fraction": "Restavfall",
+      "address": "Grasholmen-1",
+      "latitude": 58.9752568,
+      "longitude": 5.7468228,
+      "counterRaw": 2,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20261005",
+      "readingDate": "2026-10-05",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1958": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1958",
+      "fraction": "Papir",
+      "address": "Vaisenhusgate 2-Storhaug",
+      "latitude": 58.9674825,
+      "longitude": 5.7390691,
+      "counterRaw": 608,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260528",
+      "readingDate": "2026-05-28",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4029": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4029",
+      "fraction": "Rest-næring",
+      "address": "Tau skole - Strand",
+      "latitude": 59.0630596,
+      "longitude": 5.9227309,
+      "counterRaw": 136,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20240120",
+      "readingDate": "2024-01-20",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4828": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4828",
+      "fraction": "Bio",
+      "address": "Olsokveien 29 Sandnes",
+      "latitude": 58.8227711,
+      "longitude": 5.7061027,
+      "counterRaw": 393,
+      "fillheightRaw": 2214,
+      "temperatureRaw": 11,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1947": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1947",
+      "fraction": "Glass/metall",
+      "address": "Austmarka - Vigrestad",
+      "latitude": 58.5708567,
+      "longitude": 5.6995368,
+      "counterRaw": 69,
+      "fillheightRaw": 1922,
+      "temperatureRaw": 0,
+      "sourceDateRaw": "20231128",
+      "readingDate": "2023-11-28",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1642": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1642",
+      "fraction": "Bio",
+      "address": "Skrubbholen -2 Bogali",
+      "latitude": 58.8144844,
+      "longitude": 5.7615914,
+      "counterRaw": 22,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20250422",
+      "readingDate": "2025-04-22",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4077": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4077",
+      "fraction": "Restavfall",
+      "address": "Solandstrappa - Vistegata",
+      "latitude": 58.9759173,
+      "longitude": 5.7135221,
+      "counterRaw": 770,
+      "fillheightRaw": 0,
+      "temperatureRaw": 78,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3268": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3268",
+      "fraction": "Rest-næring",
+      "address": "Kampen skole",
+      "latitude": 58.9722648,
+      "longitude": 5.7158871,
+      "counterRaw": 260,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260310",
+      "readingDate": "2026-03-10",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3912": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3912",
+      "fraction": "Papir",
+      "address": "Hundvåg Parken",
+      "latitude": 58.9934233,
+      "longitude": 5.7336965,
+      "counterRaw": 439,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260709",
+      "readingDate": "2026-07-09",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1892": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1892",
+      "fraction": "Rest-næring",
+      "address": "Steinerskolen",
+      "latitude": 58.9382431,
+      "longitude": 5.7341038,
+      "counterRaw": 141,
+      "fillheightRaw": 0,
+      "temperatureRaw": 0,
+      "sourceDateRaw": "20251120",
+      "readingDate": "2025-11-20",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3806": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3806",
+      "fraction": "Restavfall",
+      "address": "Lye Brl",
+      "latitude": 58.7323787,
+      "longitude": 5.7349183,
+      "counterRaw": 249,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260914",
+      "readingDate": "2026-09-14",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "636": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "636",
+      "fraction": "Papir",
+      "address": "Sørbøbakken-2",
+      "latitude": 58.8323775,
+      "longitude": 5.7258686,
+      "counterRaw": 97,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20251028",
+      "readingDate": "2025-10-28",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3243": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3243",
+      "fraction": "Papir",
+      "address": "Ånundskaret - Ålgård",
+      "latitude": 58.7692951,
+      "longitude": 5.8357172,
+      "counterRaw": 439,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20251015",
+      "readingDate": "2025-10-15",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2175": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2175",
+      "fraction": "Papir",
+      "address": "Øvramarka - Sviland",
+      "latitude": 58.8351521,
+      "longitude": 5.8179498,
+      "counterRaw": 246,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260914",
+      "readingDate": "2026-09-14",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2027": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2027",
+      "fraction": "Papir",
+      "address": "Vindmøllebakken - Støperigata",
+      "latitude": 58.9709283,
+      "longitude": 5.7520618,
+      "counterRaw": 14,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20250417",
+      "readingDate": "2025-04-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2119": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2119",
+      "fraction": "Papir",
+      "address": "Gulaksveien  - SiS Bolig",
+      "latitude": 58.9391485,
+      "longitude": 5.7415301,
+      "counterRaw": 9,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260810",
+      "readingDate": "2026-08-10",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4226": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4226",
+      "fraction": "Glass/metall",
+      "address": "Sentrumsgården-Varhaug",
+      "latitude": 58.6171843,
+      "longitude": 5.6463003,
+      "counterRaw": 236,
+      "fillheightRaw": 2419,
+      "temperatureRaw": 0,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2061": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2061",
+      "fraction": "Bio",
+      "address": "Verven 2",
+      "latitude": 58.9716914,
+      "longitude": 5.7474358,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20220605",
+      "readingDate": "2022-06-05",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2154": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2154",
+      "fraction": "Glass/metall",
+      "address": "Prestaskjersarmen",
+      "latitude": 58.9527832,
+      "longitude": 5.6034643,
+      "counterRaw": 2,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260907",
+      "readingDate": "2026-09-07",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1523": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1523",
+      "fraction": "Restavfall",
+      "address": "Seljehagen",
+      "latitude": 58.8934416,
+      "longitude": 5.726072,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20251223",
+      "readingDate": "2025-12-23",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2081": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2081",
+      "fraction": "Bio",
+      "address": "Hansabeen",
+      "latitude": 58.8662073,
+      "longitude": 5.7149123,
+      "counterRaw": 85,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20250502",
+      "readingDate": "2025-05-02",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2452": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2452",
+      "fraction": "Papir",
+      "address": "Dronningåsen",
+      "latitude": 58.9024296,
+      "longitude": 5.7295827,
+      "counterRaw": 613,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20261110",
+      "readingDate": "2026-11-10",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2673": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2673",
+      "fraction": "Bio",
+      "address": "Møhldalhagen - 2",
+      "latitude": 58.9532837,
+      "longitude": 5.6660797,
+      "counterRaw": 259,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260316",
+      "readingDate": "2026-03-16",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1912": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1912",
+      "fraction": "Glass/metall",
+      "address": "Hetlandsparken",
+      "latitude": 58.7345467,
+      "longitude": 5.6517938,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": 0,
+      "sourceDateRaw": "20230920",
+      "readingDate": "2023-09-20",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "292": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "292",
+      "fraction": "Papir",
+      "address": "Madlamark II BRL - 3",
+      "latitude": 58.9449523,
+      "longitude": 5.6921187,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20220520",
+      "readingDate": "2022-05-20",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2542": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2542",
+      "fraction": "Restavfall",
+      "address": "Amboltveien 2 Hommersåk",
+      "latitude": 58.931247,
+      "longitude": 5.8553355,
+      "counterRaw": 265,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20261025",
+      "readingDate": "2026-10-25",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4951": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4951",
+      "fraction": "Restavfall",
+      "address": "Alvakroken 2 - Myklebust",
+      "latitude": 58.9468488,
+      "longitude": 5.5843906,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20250519",
+      "readingDate": "2025-05-19",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1658": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1658",
+      "fraction": "Restavfall",
+      "address": "Prestaskjerstunet-Jåsund 3",
+      "latitude": 58.9555836,
+      "longitude": 5.6053329,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20261008",
+      "readingDate": "2026-10-08",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2034": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2034",
+      "fraction": "Papir",
+      "address": "Eivindsholen 2",
+      "latitude": 58.7276369,
+      "longitude": 5.6637032,
+      "counterRaw": 37,
+      "fillheightRaw": 1830,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260121",
+      "readingDate": "2026-01-21",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1139": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1139",
+      "fraction": "Rest-næring",
+      "address": "Rosseland Skole",
+      "latitude": 58.7312272,
+      "longitude": 5.6584953,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20201209",
+      "readingDate": "2020-12-09",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2593": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2593",
+      "fraction": "Restavfall",
+      "address": "Myklebust - Sjøleik",
+      "latitude": 58.9440023,
+      "longitude": 5.5768308,
+      "counterRaw": 6,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260627",
+      "readingDate": "2026-06-27",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1242": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1242",
+      "fraction": "Papir",
+      "address": "Anton Brøggersgate",
+      "latitude": 58.9425303,
+      "longitude": 5.6876082,
+      "counterRaw": 11,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20261112",
+      "readingDate": "2026-11-12",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1479": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1479",
+      "fraction": "Bio",
+      "address": "Seljehagen",
+      "latitude": 58.8934416,
+      "longitude": 5.726072,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20240122",
+      "readingDate": "2024-01-22",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2805": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2805",
+      "fraction": "Restavfall",
+      "address": "Vistelee 1",
+      "latitude": 58.9868816,
+      "longitude": 5.6126727,
+      "counterRaw": 129,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260803",
+      "readingDate": "2026-08-03",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3108": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3108",
+      "fraction": "Papir",
+      "address": "Seaview -1",
+      "latitude": 58.9178646,
+      "longitude": 5.7329941,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260427",
+      "readingDate": "2026-04-27",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3353": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3353",
+      "fraction": "Papir",
+      "address": "Kvernhusbakken 2 - Kleivane",
+      "latitude": 58.8336326,
+      "longitude": 5.7702742,
+      "counterRaw": 801,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20250901",
+      "readingDate": "2025-09-01",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3170": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3170",
+      "fraction": "Restavfall",
+      "address": "Breivikveien 1",
+      "latitude": 58.9290587,
+      "longitude": 5.8417796,
+      "counterRaw": 224,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260928",
+      "readingDate": "2026-09-28",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3132": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3132",
+      "fraction": "Papir",
+      "address": "Verven 2",
+      "latitude": 58.9716914,
+      "longitude": 5.7474358,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260106",
+      "readingDate": "2026-01-06",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2078": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2078",
+      "fraction": "Restavfall",
+      "address": "Rosenli Lavblokker-1",
+      "latitude": 58.9611838,
+      "longitude": 5.7658442,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20211003",
+      "readingDate": "2021-10-03",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3411": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3411",
+      "fraction": "Papir",
+      "address": "Rosenli Lavblokker-1",
+      "latitude": 58.9614509,
+      "longitude": 5.7645332,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20250712",
+      "readingDate": "2025-07-12",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "5161": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "5161",
+      "fraction": "Rest-næring",
+      "address": "Sundelia Barnehage",
+      "latitude": 58.9643007,
+      "longitude": 5.6129044,
+      "counterRaw": 240,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260713",
+      "readingDate": "2026-07-13",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4013": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4013",
+      "fraction": "Rest-vask",
+      "address": "Olav Kyrresgate 2",
+      "latitude": 58.9704119,
+      "longitude": 5.7260992,
+      "counterRaw": 0,
+      "fillheightRaw": 318,
+      "temperatureRaw": 10,
+      "sourceDateRaw": "20200127",
+      "readingDate": "2020-01-27",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1985": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1985",
+      "fraction": "Restavfall",
+      "address": "Øvramarka - Sviland",
+      "latitude": 58.8351521,
+      "longitude": 5.8179498,
+      "counterRaw": 576,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260729",
+      "readingDate": "2026-07-29",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4759": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4759",
+      "fraction": "Bio",
+      "address": "Hinna Park Panorama",
+      "latitude": 58.9163489,
+      "longitude": 5.736703,
+      "counterRaw": 418,
+      "fillheightRaw": 2338,
+      "temperatureRaw": 0,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4014": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4014",
+      "fraction": "Papir",
+      "address": "Grasholmen-2",
+      "latitude": 58.9759177,
+      "longitude": 5.7461417,
+      "counterRaw": 1,
+      "fillheightRaw": 362,
+      "temperatureRaw": 31,
+      "sourceDateRaw": "20240808",
+      "readingDate": "2024-08-08",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2082": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2082",
+      "fraction": "Restavfall",
+      "address": "Verven 2",
+      "latitude": 58.9716914,
+      "longitude": 5.7474358,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20250914",
+      "readingDate": "2025-09-14",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1106": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1106",
+      "fraction": "Restavfall",
+      "address": "Kari Lofthus gate",
+      "latitude": 58.9207633,
+      "longitude": 5.7213212,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20210727",
+      "readingDate": "2021-07-27",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4366": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4366",
+      "fraction": "Restavfall",
+      "address": "Roald Amundsens gate 28A",
+      "latitude": 58.8612041,
+      "longitude": 5.7435673,
+      "counterRaw": 546,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260713",
+      "readingDate": "2026-07-13",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1627": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1627",
+      "fraction": "Glass/metall",
+      "address": "Miljøstasjon Tasta",
+      "latitude": 58.9837031,
+      "longitude": 5.6911085,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20250909",
+      "readingDate": "2025-09-09",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2731": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2731",
+      "fraction": "Bio",
+      "address": "Vaisenhusgate 2-Storhaug",
+      "latitude": 58.9677539,
+      "longitude": 5.7380238,
+      "counterRaw": 148,
+      "fillheightRaw": 0,
+      "temperatureRaw": 0,
+      "sourceDateRaw": "20260608",
+      "readingDate": "2026-06-08",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2006": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2006",
+      "fraction": "Restavfall",
+      "address": "Novvegen",
+      "latitude": 58.9323292,
+      "longitude": 5.6985143,
+      "counterRaw": 0,
+      "fillheightRaw": 188,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20220606",
+      "readingDate": "2022-06-06",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1604": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1604",
+      "fraction": "Restavfall",
+      "address": "Prestaskjerslia - 2",
+      "latitude": 58.9534066,
+      "longitude": 5.6040115,
+      "counterRaw": 6,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20261008",
+      "readingDate": "2026-10-08",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1932": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1932",
+      "fraction": "Restavfall",
+      "address": "Madlamarkveien 96",
+      "latitude": 58.9449504,
+      "longitude": 5.682385,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": 0,
+      "sourceDateRaw": "20221005",
+      "readingDate": "2022-10-05",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2715": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2715",
+      "fraction": "Restavfall",
+      "address": "Skrubbholen -2 Bogali",
+      "latitude": 58.8165614,
+      "longitude": 5.761768,
+      "counterRaw": 570,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260819",
+      "readingDate": "2026-08-19",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4115": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4115",
+      "fraction": "Glass/metall",
+      "address": "Paradis Brygge 1",
+      "latitude": 58.953613,
+      "longitude": 5.7441758,
+      "counterRaw": 1021,
+      "fillheightRaw": 2304,
+      "temperatureRaw": 10,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1938": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1938",
+      "fraction": "Glass/metall",
+      "address": "Klokkartunet - Vinkelbygg",
+      "latitude": 58.6144587,
+      "longitude": 5.6604601,
+      "counterRaw": 148,
+      "fillheightRaw": 0,
+      "temperatureRaw": 0,
+      "sourceDateRaw": "20230331",
+      "readingDate": "2023-03-31",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2476": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2476",
+      "fraction": "Papir",
+      "address": "Mercur 1 Tjensvolltorget",
+      "latitude": 58.9498457,
+      "longitude": 5.6948658,
+      "counterRaw": 640,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260827",
+      "readingDate": "2026-08-27",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2454": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2454",
+      "fraction": "Restavfall",
+      "address": "Rosenli Lavblokker-1",
+      "latitude": 58.9614509,
+      "longitude": 5.7645332,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20261021",
+      "readingDate": "2026-10-21",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4035": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4035",
+      "fraction": "Bio",
+      "address": "Bøtunet Nærbø",
+      "latitude": 58.6711531,
+      "longitude": 5.6511158,
+      "counterRaw": 927,
+      "fillheightRaw": 2305,
+      "temperatureRaw": 10,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4185": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4185",
+      "fraction": "Restavfall",
+      "address": "Hundvåg Alle-2",
+      "latitude": 58.9935487,
+      "longitude": 5.7304479,
+      "counterRaw": 976,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20251208",
+      "readingDate": "2025-12-08",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4411": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4411",
+      "fraction": "Restavfall",
+      "address": "Hytter - Høle Kai",
+      "latitude": 58.9093785,
+      "longitude": 5.9578599,
+      "counterRaw": 756,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260701",
+      "readingDate": "2026-07-01",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3749": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3749",
+      "fraction": "Bio",
+      "address": "Verksgaten-2",
+      "latitude": 58.9704976,
+      "longitude": 5.7457229,
+      "counterRaw": 769,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260714",
+      "readingDate": "2026-07-14",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3636": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3636",
+      "fraction": "Papir",
+      "address": "Havrestien Og Slåtthaug Bh",
+      "latitude": 58.9530665,
+      "longitude": 5.6591114,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20210419",
+      "readingDate": "2021-04-19",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4381": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4381",
+      "fraction": "Rest-næring",
+      "address": "Vardheia ungdomsskole",
+      "latitude": 58.7424269,
+      "longitude": 5.6437863,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20210129",
+      "readingDate": "2021-01-29",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "573": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "573",
+      "fraction": "Papir",
+      "address": "Hjalmar Johansensgate",
+      "latitude": 58.9504019,
+      "longitude": 5.7264821,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20210331",
+      "readingDate": "2021-03-31",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1222": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1222",
+      "fraction": "Restavfall",
+      "address": "Skulehagen 2",
+      "latitude": 58.773773,
+      "longitude": 5.6279291,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20251202",
+      "readingDate": "2025-12-02",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "9": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "9",
+      "fraction": "Papir",
+      "address": "Tjensvoll Terrasse 1",
+      "latitude": 58.9530097,
+      "longitude": 5.6929359,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20241213",
+      "readingDate": "2024-12-13",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "182": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "182",
+      "fraction": "Restavfall",
+      "address": "Vindhagen 1- Austrått Hageby",
+      "latitude": 58.843742,
+      "longitude": 5.7463314,
+      "counterRaw": 122,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20251223",
+      "readingDate": "2025-12-23",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2774": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2774",
+      "fraction": "Restavfall",
+      "address": "Tunbakken - 2",
+      "latitude": 58.8867653,
+      "longitude": 5.6708514,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": 25,
+      "sourceDateRaw": "20250921",
+      "readingDate": "2025-09-21",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4706": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4706",
+      "fraction": "Papir",
+      "address": "Eivindsholen 6",
+      "latitude": 58.7268174,
+      "longitude": 5.6687373,
+      "counterRaw": 880,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260208",
+      "readingDate": "2026-02-08",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4937": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4937",
+      "fraction": "Rest-næring",
+      "address": "Smietunet Barnehage",
+      "latitude": 58.9825387,
+      "longitude": 5.6857879,
+      "counterRaw": 819,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260325",
+      "readingDate": "2026-03-25",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2343": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2343",
+      "fraction": "Rest-næring",
+      "address": "Ramsviktunet Sykehjem",
+      "latitude": 58.9574246,
+      "longitude": 5.754971,
+      "counterRaw": 329,
+      "fillheightRaw": 2429,
+      "temperatureRaw": 10,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4336": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4336",
+      "fraction": "Bio",
+      "address": "Geilen 2 - Kjerrberget SørvestBFK1 B6 og B7",
+      "latitude": 58.8838033,
+      "longitude": 5.6788485,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20240521",
+      "readingDate": "2024-05-21",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2609": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2609",
+      "fraction": "Restavfall",
+      "address": "Stokkaveien 21",
+      "latitude": 58.9708996,
+      "longitude": 5.7207526,
+      "counterRaw": 62,
+      "fillheightRaw": 0,
+      "temperatureRaw": 12,
+      "sourceDateRaw": "20261011",
+      "readingDate": "2026-10-11",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2561": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2561",
+      "fraction": "Restavfall",
+      "address": "Havrestien Og Slåtthaug Bh",
+      "latitude": 58.9530665,
+      "longitude": 5.6591114,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260512",
+      "readingDate": "2026-05-12",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3734": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3734",
+      "fraction": "Papir",
+      "address": "Eivindsholen 6",
+      "latitude": 58.7245571,
+      "longitude": 5.6668538,
+      "counterRaw": 26,
+      "fillheightRaw": 1288,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20231201",
+      "readingDate": "2023-12-01",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3889": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3889",
+      "fraction": "Glass/metall",
+      "address": "Breivik 33",
+      "latitude": 58.9652184,
+      "longitude": 5.7632307,
+      "counterRaw": 612,
+      "fillheightRaw": 2250,
+      "temperatureRaw": 13,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2219": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2219",
+      "fraction": "Papir-næring",
+      "address": "Håland Skole Hålandsveien 21",
+      "latitude": 58.8596003,
+      "longitude": 5.5843664,
+      "counterRaw": 111,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260415",
+      "readingDate": "2026-04-15",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1304": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1304",
+      "fraction": "Rest-næring",
+      "address": "Maurtuå Barnehage",
+      "latitude": 58.7304429,
+      "longitude": 5.6795175,
+      "counterRaw": 0,
+      "fillheightRaw": 1780,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20210128",
+      "readingDate": "2021-01-28",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1263": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1263",
+      "fraction": "Papir-næring",
+      "address": "Jåtten skole",
+      "latitude": 58.9148965,
+      "longitude": 5.7247548,
+      "counterRaw": 463,
+      "fillheightRaw": 1189,
+      "temperatureRaw": 3,
+      "sourceDateRaw": "20241211",
+      "readingDate": "2024-12-11",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2512": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2512",
+      "fraction": "Papir",
+      "address": "Slettestien 3",
+      "latitude": 58.8837339,
+      "longitude": 5.6509142,
+      "counterRaw": 0,
+      "fillheightRaw": 752,
+      "temperatureRaw": 31,
+      "sourceDateRaw": "20210807",
+      "readingDate": "2021-08-07",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1519": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1519",
+      "fraction": "Bio",
+      "address": "Prestaskjerstunet-Jåsund 3",
+      "latitude": 58.9544212,
+      "longitude": 5.6069261,
+      "counterRaw": 3,
+      "fillheightRaw": 1982,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20261008",
+      "readingDate": "2026-10-08",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2242": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2242",
+      "fraction": "Papir-næring",
+      "address": "Sørbø skole",
+      "latitude": 58.8260913,
+      "longitude": 5.7294119,
+      "counterRaw": 510,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260414",
+      "readingDate": "2026-04-14",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "91": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "91",
+      "fraction": "Bio",
+      "address": "Elveparken",
+      "latitude": 58.7373687,
+      "longitude": 5.6508283,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20211201",
+      "readingDate": "2021-12-01",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2777": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2777",
+      "fraction": "Bio",
+      "address": "Prestaskjerslia - 2",
+      "latitude": 58.9534066,
+      "longitude": 5.6040115,
+      "counterRaw": 1,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260909",
+      "readingDate": "2026-09-09",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1831": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1831",
+      "fraction": "Restavfall",
+      "address": "Molkeholen",
+      "latitude": 58.9525625,
+      "longitude": 5.6840742,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": 0,
+      "sourceDateRaw": "20241119",
+      "readingDate": "2024-11-19",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "5273": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "5273",
+      "fraction": "Papir",
+      "address": "Tårngata v/ Joker",
+      "latitude": 58.9674954,
+      "longitude": 5.7402474,
+      "counterRaw": 1,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20251009",
+      "readingDate": "2025-10-09",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3927": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3927",
+      "fraction": "Papir",
+      "address": "Eivindvegen",
+      "latitude": 58.8980525,
+      "longitude": 5.6518701,
+      "counterRaw": 5,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260527",
+      "readingDate": "2026-05-27",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1847": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1847",
+      "fraction": "Rest-næring",
+      "address": "Madlavoll Barnehage",
+      "latitude": 58.9445153,
+      "longitude": 5.691213,
+      "counterRaw": 157,
+      "fillheightRaw": 1902,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20250617",
+      "readingDate": "2025-06-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1311": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1311",
+      "fraction": "Papir",
+      "address": "Mercur 1 Tjensvolltorget",
+      "latitude": 58.9499796,
+      "longitude": 5.6963759,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260301",
+      "readingDate": "2026-03-01",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3974": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3974",
+      "fraction": "Restavfall",
+      "address": "Lye Brl",
+      "latitude": 58.7323787,
+      "longitude": 5.7349183,
+      "counterRaw": 764,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20261004",
+      "readingDate": "2026-10-04",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2264": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2264",
+      "fraction": "Papir",
+      "address": "Frøylandsbakken 2",
+      "latitude": 58.7717081,
+      "longitude": 5.7313463,
+      "counterRaw": 555,
+      "fillheightRaw": 2179,
+      "temperatureRaw": 12,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1857": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1857",
+      "fraction": "Bio",
+      "address": "Hillevåg Terrasse",
+      "latitude": 58.9474028,
+      "longitude": 5.7386213,
+      "counterRaw": 0,
+      "fillheightRaw": 1508,
+      "temperatureRaw": 0,
+      "sourceDateRaw": "20260817",
+      "readingDate": "2026-08-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4294": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4294",
+      "fraction": "Papir",
+      "address": "Kjerrberg Terrasse",
+      "latitude": 58.8858069,
+      "longitude": 5.6766917,
+      "counterRaw": 3,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260830",
+      "readingDate": "2026-08-30",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3959": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3959",
+      "fraction": "Bio",
+      "address": "Jadarvegen 26 - Nærbø",
+      "latitude": 58.6640122,
+      "longitude": 5.635702,
+      "counterRaw": 1,
+      "fillheightRaw": 2313,
+      "temperatureRaw": 12,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4974": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4974",
+      "fraction": "Bio",
+      "address": "Alvakroken 2 - Myklebust",
+      "latitude": 58.9468488,
+      "longitude": 5.5843906,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20250325",
+      "readingDate": "2025-03-25",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4511": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4511",
+      "fraction": "Restavfall",
+      "address": "Hytter - Høle Kai",
+      "latitude": 58.8839745,
+      "longitude": 5.8776782,
+      "counterRaw": 233,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260701",
+      "readingDate": "2026-07-01",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1213": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1213",
+      "fraction": "Restavfall",
+      "address": "Førti-Femti Sola - 2",
+      "latitude": 58.8834075,
+      "longitude": 5.6523518,
+      "counterRaw": 3,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20250115",
+      "readingDate": "2025-01-15",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1442": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1442",
+      "fraction": "Glass/metall",
+      "address": "Henrik Ibsens gate",
+      "latitude": 58.951616,
+      "longitude": 5.7104107,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20251218",
+      "readingDate": "2025-12-18",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3076": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3076",
+      "fraction": "Bio",
+      "address": "Olav Kyrresgate 2",
+      "latitude": 58.9682676,
+      "longitude": 5.7283589,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260923",
+      "readingDate": "2026-09-23",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4154": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4154",
+      "fraction": "Papir-næring",
+      "address": "Kvernevik Barnehage",
+      "latitude": 58.9704462,
+      "longitude": 5.6049594,
+      "counterRaw": 267,
+      "fillheightRaw": 2430,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1264": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1264",
+      "fraction": "Restavfall",
+      "address": "Ofolskroken",
+      "latitude": 58.8997996,
+      "longitude": 5.7216327,
+      "counterRaw": 556,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260622",
+      "readingDate": "2026-06-22",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1306": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1306",
+      "fraction": "Bio",
+      "address": "Eivindsholen 3",
+      "latitude": 58.7259412,
+      "longitude": 5.6673724,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260714",
+      "readingDate": "2026-07-14",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2110": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2110",
+      "fraction": "Rest-næring",
+      "address": "Riska BOAS",
+      "latitude": 58.9283637,
+      "longitude": 5.8532963,
+      "counterRaw": 554,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260914",
+      "readingDate": "2026-09-14",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "745": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "745",
+      "fraction": "Bio",
+      "address": "Stokkaveien 21",
+      "latitude": 58.9708996,
+      "longitude": 5.7207526,
+      "counterRaw": 515,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20261011",
+      "readingDate": "2026-10-11",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "756": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "756",
+      "fraction": "Papir",
+      "address": "Stokkaveien 21",
+      "latitude": 58.9708996,
+      "longitude": 5.7207526,
+      "counterRaw": 113,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20261011",
+      "readingDate": "2026-10-11",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4238": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4238",
+      "fraction": "Papir",
+      "address": "Landsbyhagen",
+      "latitude": 58.9981694,
+      "longitude": 5.619943,
+      "counterRaw": 634,
+      "fillheightRaw": 2179,
+      "temperatureRaw": 12,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4614": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4614",
+      "fraction": "Restavfall",
+      "address": "Folkvordveien",
+      "latitude": 58.853736,
+      "longitude": 5.7088366,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260917",
+      "readingDate": "2026-09-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1325": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1325",
+      "fraction": "Papir",
+      "address": "Serigstadgården",
+      "latitude": 58.7360671,
+      "longitude": 5.6498193,
+      "counterRaw": 820,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20251223",
+      "readingDate": "2025-12-23",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1452": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1452",
+      "fraction": "Restavfall",
+      "address": "Langgata 17 - Vigrestad",
+      "latitude": 58.5712783,
+      "longitude": 5.6887796,
+      "counterRaw": 779,
+      "fillheightRaw": 2429,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4144": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4144",
+      "fraction": "Papir",
+      "address": "Jåtten Øst-Stasjon 2 (Nord)",
+      "latitude": 58.9124037,
+      "longitude": 5.7238878,
+      "counterRaw": 891,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20231007",
+      "readingDate": "2023-10-07",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2790": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2790",
+      "fraction": "Restavfall",
+      "address": "Lensmannskroken 2",
+      "latitude": 58.8921186,
+      "longitude": 5.6504024,
+      "counterRaw": 10,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20230504",
+      "readingDate": "2023-05-04",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3219": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3219",
+      "fraction": "Papir",
+      "address": "Indre Vågen-1",
+      "latitude": 58.851598,
+      "longitude": 5.7450135,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20250507",
+      "readingDate": "2025-05-07",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2799": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2799",
+      "fraction": "Bio",
+      "address": "Myklebust - Sjøleik",
+      "latitude": 58.9467013,
+      "longitude": 5.573632,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20210111",
+      "readingDate": "2021-01-11",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "333": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "333",
+      "fraction": "Restavfall",
+      "address": "Anton Brøggersgate",
+      "latitude": 58.9425303,
+      "longitude": 5.6876082,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20250728",
+      "readingDate": "2025-07-28",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2304": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2304",
+      "fraction": "Bio",
+      "address": "Kvitodden - rekkehus - 4 v/Havertveien",
+      "latitude": 59.0006314,
+      "longitude": 5.7179768,
+      "counterRaw": 80,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20250308",
+      "readingDate": "2025-03-08",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3583": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3583",
+      "fraction": "Glass/metall",
+      "address": "Ydalir leilighetshotell",
+      "latitude": 58.9353469,
+      "longitude": 5.7018399,
+      "counterRaw": 105,
+      "fillheightRaw": 2286,
+      "temperatureRaw": 10,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "451": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "451",
+      "fraction": "Restavfall",
+      "address": "Konradhagen",
+      "latitude": 58.8197161,
+      "longitude": 5.7056747,
+      "counterRaw": 169,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20240211",
+      "readingDate": "2024-02-11",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3058": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3058",
+      "fraction": "Glass/metall",
+      "address": "Elgefaret - 2",
+      "latitude": 58.8970049,
+      "longitude": 5.7285096,
+      "counterRaw": 0,
+      "fillheightRaw": 2365,
+      "temperatureRaw": 12,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3822": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3822",
+      "fraction": "Bio",
+      "address": "Slettmyra Velforening",
+      "latitude": 58.9022229,
+      "longitude": 5.7091643,
+      "counterRaw": 641,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20250113",
+      "readingDate": "2025-01-13",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4268": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4268",
+      "fraction": "Glass/metall",
+      "address": "Bakkevoll BRL - Bjaalandsgate 2-4",
+      "latitude": 58.9506758,
+      "longitude": 5.7375825,
+      "counterRaw": 1200,
+      "fillheightRaw": 2304,
+      "temperatureRaw": 10,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4197": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4197",
+      "fraction": "Bio",
+      "address": "Grandgården",
+      "latitude": 58.7351182,
+      "longitude": 5.6502238,
+      "counterRaw": 255,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260713",
+      "readingDate": "2026-07-13",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1773": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1773",
+      "fraction": "Papir-næring",
+      "address": "Tananger leilighetshotell",
+      "latitude": 58.9167298,
+      "longitude": 5.6025989,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": 0,
+      "sourceDateRaw": "20260912",
+      "readingDate": "2026-09-12",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3634": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3634",
+      "fraction": "Papir",
+      "address": "ÅBOAS Ålgård",
+      "latitude": 58.7675289,
+      "longitude": 5.8474822,
+      "counterRaw": 552,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20261007",
+      "readingDate": "2026-10-07",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "5264": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "5264",
+      "fraction": "Papir",
+      "address": "Haugabergstien velforening",
+      "latitude": 58.8977271,
+      "longitude": 5.7122539,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20261111",
+      "readingDate": "2026-11-11",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2670": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2670",
+      "fraction": "Papir-næring",
+      "address": "Sundelia Barnehage",
+      "latitude": 58.9643007,
+      "longitude": 5.6129044,
+      "counterRaw": 555,
+      "fillheightRaw": 2312,
+      "temperatureRaw": 11,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2802": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2802",
+      "fraction": "Papir",
+      "address": "Elgefaret - 2",
+      "latitude": 58.8970049,
+      "longitude": 5.7285096,
+      "counterRaw": 18,
+      "fillheightRaw": 1830,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260113",
+      "readingDate": "2026-01-13",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4482": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4482",
+      "fraction": "Papir",
+      "address": "Jærveien 3 og 5",
+      "latitude": 58.8490586,
+      "longitude": 5.7302587,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260713",
+      "readingDate": "2026-07-13",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3377": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3377",
+      "fraction": "Glass/metall",
+      "address": "Miljøstasjon Hillevåg Torg",
+      "latitude": 58.9486716,
+      "longitude": 5.7413281,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20250817",
+      "readingDate": "2025-08-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4542": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4542",
+      "fraction": "Restavfall",
+      "address": "Campus 2",
+      "latitude": 58.9392142,
+      "longitude": 5.7010522,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20220422",
+      "readingDate": "2022-04-22",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4674": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4674",
+      "fraction": "Restavfall",
+      "address": "Prestaskjersarmen",
+      "latitude": 58.9527832,
+      "longitude": 5.6034643,
+      "counterRaw": 11,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20261013",
+      "readingDate": "2026-10-13",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1155": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1155",
+      "fraction": "Restavfall",
+      "address": "Rosehagen",
+      "latitude": 58.9604284,
+      "longitude": 5.6882408,
+      "counterRaw": 14,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20240628",
+      "readingDate": "2024-06-28",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1375": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1375",
+      "fraction": "Papir",
+      "address": "Prestaskjerstunet-Jåsund 3",
+      "latitude": 58.9544212,
+      "longitude": 5.6069261,
+      "counterRaw": 2,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260907",
+      "readingDate": "2026-09-07",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3903": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3903",
+      "fraction": "Plast",
+      "address": "Miljøstasjon Grødem",
+      "latitude": 59.008427,
+      "longitude": 5.6505362,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20231228",
+      "readingDate": "2023-12-28",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1740": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1740",
+      "fraction": "Restavfall",
+      "address": "Nordheiå",
+      "latitude": 59.000713,
+      "longitude": 5.6081189,
+      "counterRaw": 148,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20250907",
+      "readingDate": "2025-09-07",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2464": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2464",
+      "fraction": "Bio",
+      "address": "Lye Brl",
+      "latitude": 58.7323787,
+      "longitude": 5.7349183,
+      "counterRaw": 493,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20261004",
+      "readingDate": "2026-10-04",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "546": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "546",
+      "fraction": "Restavfall",
+      "address": "Hjalmar Johansensgate",
+      "latitude": 58.9504019,
+      "longitude": 5.7264821,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20240716",
+      "readingDate": "2024-07-16",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2188": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2188",
+      "fraction": "Rest-næring",
+      "address": "Undheim gravlund",
+      "latitude": 58.682512,
+      "longitude": 5.7736633,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20220922",
+      "readingDate": "2022-09-22",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2351": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2351",
+      "fraction": "Glass/metall",
+      "address": "Skadbergbakken - 4",
+      "latitude": 58.8862148,
+      "longitude": 5.6693692,
+      "counterRaw": 0,
+      "fillheightRaw": 2402,
+      "temperatureRaw": 9,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4080": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4080",
+      "fraction": "Restavfall",
+      "address": "Sentrumsparken Randaberg",
+      "latitude": 58.9985255,
+      "longitude": 5.6157634,
+      "counterRaw": 0,
+      "fillheightRaw": 1611,
+      "temperatureRaw": 21,
+      "sourceDateRaw": "20220505",
+      "readingDate": "2022-05-05",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1762": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1762",
+      "fraction": "Restavfall",
+      "address": "Urbania",
+      "latitude": 58.8414988,
+      "longitude": 5.7348575,
+      "counterRaw": 446,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260319",
+      "readingDate": "2026-03-19",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2909": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2909",
+      "fraction": "Restavfall",
+      "address": "Hillevåg Terrasse",
+      "latitude": 58.9474028,
+      "longitude": 5.7386213,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": 48,
+      "sourceDateRaw": "20240522",
+      "readingDate": "2024-05-22",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3015": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3015",
+      "fraction": "Bio",
+      "address": "Prestaskjerstunet-Jåsund 3",
+      "latitude": 58.9555836,
+      "longitude": 5.6053329,
+      "counterRaw": 0,
+      "fillheightRaw": 1982,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20261008",
+      "readingDate": "2026-10-08",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3061": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3061",
+      "fraction": "Papir-næring",
+      "address": "Austråtthallen",
+      "latitude": 58.8429093,
+      "longitude": 5.7549078,
+      "counterRaw": 81,
+      "fillheightRaw": 2262,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20261215",
+      "readingDate": "2026-12-15",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2157": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2157",
+      "fraction": "Bio",
+      "address": "Prestaskjersarmen",
+      "latitude": 58.9527832,
+      "longitude": 5.6034643,
+      "counterRaw": 0,
+      "fillheightRaw": 1690,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20230627",
+      "readingDate": "2023-06-27",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2515": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2515",
+      "fraction": "Bio",
+      "address": "Raunåkervegen",
+      "latitude": 58.6819422,
+      "longitude": 5.7707277,
+      "counterRaw": 472,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260909",
+      "readingDate": "2026-09-09",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3379": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3379",
+      "fraction": "Restavfall",
+      "address": "Rødkløverveien",
+      "latitude": 58.8833292,
+      "longitude": 5.6788962,
+      "counterRaw": 11,
+      "fillheightRaw": 2431,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20261218",
+      "readingDate": "2026-12-18",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1463": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1463",
+      "fraction": "Restavfall",
+      "address": "Verven 2",
+      "latitude": 58.9716914,
+      "longitude": 5.7474358,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": 0,
+      "sourceDateRaw": "20261005",
+      "readingDate": "2026-10-05",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2158": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2158",
+      "fraction": "Bio",
+      "address": "Sandangersvingen - 2",
+      "latitude": 58.8864094,
+      "longitude": 5.669788,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20230413",
+      "readingDate": "2023-04-13",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1961": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1961",
+      "fraction": "Papir-næring",
+      "address": "Steinerskolen",
+      "latitude": 58.9382431,
+      "longitude": 5.7341038,
+      "counterRaw": 545,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20251103",
+      "readingDate": "2025-11-03",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3041": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3041",
+      "fraction": "Papir",
+      "address": "Hetlandsgården sameie",
+      "latitude": 58.7314421,
+      "longitude": 5.6513191,
+      "counterRaw": 920,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260506",
+      "readingDate": "2026-05-06",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3326": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3326",
+      "fraction": "Rest-næring",
+      "address": "Skorpefjell barnehage",
+      "latitude": 59.0618649,
+      "longitude": 5.6863894,
+      "counterRaw": 996,
+      "fillheightRaw": 2430,
+      "temperatureRaw": 10,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "72": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "72",
+      "fraction": "Restavfall",
+      "address": "Grasholmen-2",
+      "latitude": 58.9759177,
+      "longitude": 5.7461417,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260423",
+      "readingDate": "2026-04-23",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2762": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2762",
+      "fraction": "Papir",
+      "address": "Grannesstien",
+      "latitude": 58.9304862,
+      "longitude": 5.693863,
+      "counterRaw": 50,
+      "fillheightRaw": 0,
+      "temperatureRaw": 12,
+      "sourceDateRaw": "20240310",
+      "readingDate": "2024-03-10",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1392": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1392",
+      "fraction": "Restavfall",
+      "address": "Myrveien 3",
+      "latitude": 58.9791053,
+      "longitude": 5.691538,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20250818",
+      "readingDate": "2025-08-18",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1454": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1454",
+      "fraction": "Glass/metall",
+      "address": "Miljøstasjon Tasta",
+      "latitude": 58.9837031,
+      "longitude": 5.6911085,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260102",
+      "readingDate": "2026-01-02",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3184": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3184",
+      "fraction": "Papir-næring",
+      "address": "Sunde skole",
+      "latitude": 58.9620303,
+      "longitude": 5.6208329,
+      "counterRaw": 596,
+      "fillheightRaw": 2429,
+      "temperatureRaw": 12,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2162": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2162",
+      "fraction": "Papir",
+      "address": "Kvartalet Tasta - 2",
+      "latitude": 58.9841441,
+      "longitude": 5.6892156,
+      "counterRaw": 568,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20251202",
+      "readingDate": "2025-12-02",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3049": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3049",
+      "fraction": "Restavfall",
+      "address": "Myklebust - Sjøleik",
+      "latitude": 58.9478797,
+      "longitude": 5.5826615,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20240425",
+      "readingDate": "2024-04-25",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1154": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1154",
+      "fraction": "Papir",
+      "address": "Erika Nissens vei 4",
+      "latitude": 58.9633002,
+      "longitude": 5.7027573,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": 0,
+      "sourceDateRaw": "20211103",
+      "readingDate": "2021-11-03",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1623": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1623",
+      "fraction": "Restavfall",
+      "address": "Sandsgårdveien",
+      "latitude": 58.8379954,
+      "longitude": 5.7244564,
+      "counterRaw": 740,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260822",
+      "readingDate": "2026-08-22",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1183": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1183",
+      "fraction": "Papir",
+      "address": "Skorpefjell 4 - Skorpo",
+      "latitude": 59.0605053,
+      "longitude": 5.6929313,
+      "counterRaw": 72,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20250105",
+      "readingDate": "2025-01-05",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3845": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3845",
+      "fraction": "Rest-vask",
+      "address": "Olav Kyrresgate 2",
+      "latitude": 58.9682676,
+      "longitude": 5.7283589,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20241213",
+      "readingDate": "2024-12-13",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3056": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3056",
+      "fraction": "Papir",
+      "address": "Jåsund v/Barnehage",
+      "latitude": 58.9549195,
+      "longitude": 5.5981071,
+      "counterRaw": 6,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260907",
+      "readingDate": "2026-09-07",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3462": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3462",
+      "fraction": "Glass/metall",
+      "address": "Miljøstasjon Sentrum(Randaberg)",
+      "latitude": 58.9984586,
+      "longitude": 5.6189712,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20221101",
+      "readingDate": "2022-11-01",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4913": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4913",
+      "fraction": "Bio",
+      "address": "Stokkavannet plataa",
+      "latitude": 58.9609697,
+      "longitude": 5.6836547,
+      "counterRaw": 309,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260722",
+      "readingDate": "2026-07-22",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1615": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1615",
+      "fraction": "Restavfall",
+      "address": "Skredbakka 1 v/garasje",
+      "latitude": 58.9614559,
+      "longitude": 5.6184071,
+      "counterRaw": 10,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20230131",
+      "readingDate": "2023-01-31",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4358": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4358",
+      "fraction": "Bio",
+      "address": "Breivikveien - 1",
+      "latitude": 58.6819422,
+      "longitude": 5.7707277,
+      "counterRaw": 708,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260707",
+      "readingDate": "2026-07-07",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3460": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3460",
+      "fraction": "Restavfall",
+      "address": "Elvegården Ålgård",
+      "latitude": 58.7659484,
+      "longitude": 5.851765,
+      "counterRaw": 536,
+      "fillheightRaw": 0,
+      "temperatureRaw": 22,
+      "sourceDateRaw": "20230808",
+      "readingDate": "2023-08-08",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3574": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3574",
+      "fraction": "Restavfall",
+      "address": "Nøtteveien",
+      "latitude": 58.8483483,
+      "longitude": 5.7543578,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": 5,
+      "sourceDateRaw": "20260322",
+      "readingDate": "2026-03-22",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1656": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1656",
+      "fraction": "Restavfall",
+      "address": "Meto 2",
+      "latitude": 58.7347749,
+      "longitude": 5.6447262,
+      "counterRaw": 697,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20230814",
+      "readingDate": "2023-08-14",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4341": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4341",
+      "fraction": "Papir",
+      "address": "Kjerrberghagen",
+      "latitude": 58.8855153,
+      "longitude": 5.675658,
+      "counterRaw": 0,
+      "fillheightRaw": 961,
+      "temperatureRaw": 7,
+      "sourceDateRaw": "20240218",
+      "readingDate": "2024-02-18",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2613": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2613",
+      "fraction": "Restavfall",
+      "address": "Myklebust - Sjøleik",
+      "latitude": 58.9463466,
+      "longitude": 5.5777175,
+      "counterRaw": 0,
+      "fillheightRaw": 1830,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20251028",
+      "readingDate": "2025-10-28",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2935": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2935",
+      "fraction": "Papir",
+      "address": "Skadbergveien 2",
+      "latitude": 58.8906596,
+      "longitude": 5.666218,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20210825",
+      "readingDate": "2021-08-25",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "5009": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "5009",
+      "fraction": "Glass/metall",
+      "address": "Øvre Gauselvågen",
+      "latitude": 58.9105461,
+      "longitude": 5.7284656,
+      "counterRaw": 0,
+      "fillheightRaw": 2170,
+      "temperatureRaw": 13,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4855": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4855",
+      "fraction": "Bio",
+      "address": "Stålsvingen Jørpeland",
+      "latitude": 59.0225315,
+      "longitude": 6.0423436,
+      "counterRaw": 327,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20241104",
+      "readingDate": "2024-11-04",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3206": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3206",
+      "fraction": "Restavfall",
+      "address": "Kongshaug",
+      "latitude": 58.8879828,
+      "longitude": 5.6523864,
+      "counterRaw": 94,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20240711",
+      "readingDate": "2024-07-11",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2851": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2851",
+      "fraction": "Glass/metall",
+      "address": "Torvald Tus Veg 4",
+      "latitude": 58.7443437,
+      "longitude": 5.6419649,
+      "counterRaw": 901,
+      "fillheightRaw": 2290,
+      "temperatureRaw": 11,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4216": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4216",
+      "fraction": "Restavfall",
+      "address": "Ripstunet",
+      "latitude": 58.9599741,
+      "longitude": 5.7255882,
+      "counterRaw": 0,
+      "fillheightRaw": 300,
+      "temperatureRaw": 15,
+      "sourceDateRaw": "20211021",
+      "readingDate": "2021-10-21",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1923": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1923",
+      "fraction": "Restavfall",
+      "address": "Eivindsholen 3",
+      "latitude": 58.7259412,
+      "longitude": 5.6673724,
+      "counterRaw": 787,
+      "fillheightRaw": 0,
+      "temperatureRaw": 0,
+      "sourceDateRaw": "20260827",
+      "readingDate": "2026-08-27",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1102": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1102",
+      "fraction": "Glass/metall",
+      "address": "Dyre Vaa",
+      "latitude": 58.8679656,
+      "longitude": 5.7297112,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20221017",
+      "readingDate": "2022-10-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2896": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2896",
+      "fraction": "Glass/metall",
+      "address": "Storrvegen - 2  Klepp",
+      "latitude": 58.784432,
+      "longitude": 5.6296782,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20220226",
+      "readingDate": "2022-02-26",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4814": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4814",
+      "fraction": "Rest-næring",
+      "address": "Teknikken barnehage",
+      "latitude": 58.9536272,
+      "longitude": 5.7377566,
+      "counterRaw": 718,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260902",
+      "readingDate": "2026-09-02",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1977": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1977",
+      "fraction": "Glass/metall",
+      "address": "Bogafjell Miljøstasjon",
+      "latitude": 58.8207984,
+      "longitude": 5.7554274,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20251027",
+      "readingDate": "2025-10-27",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1310": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1310",
+      "fraction": "Rest-næring",
+      "address": "Åsenveien 116",
+      "latitude": 58.8930994,
+      "longitude": 5.6686115,
+      "counterRaw": 2,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20240407",
+      "readingDate": "2024-04-07",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1130": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1130",
+      "fraction": "Papir",
+      "address": "Campus II",
+      "latitude": 58.9392142,
+      "longitude": 5.7010522,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260322",
+      "readingDate": "2026-03-22",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1495": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1495",
+      "fraction": "Restavfall",
+      "address": "Prestaskjerstunet-Jåsund 3",
+      "latitude": 58.9544212,
+      "longitude": 5.6069261,
+      "counterRaw": 2,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260908",
+      "readingDate": "2026-09-08",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "5199": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "5199",
+      "fraction": "Papir",
+      "address": "Grasholmen - 2",
+      "latitude": 58.9759177,
+      "longitude": 5.7461417,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20250930",
+      "readingDate": "2025-09-30",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3009": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3009",
+      "fraction": "Papir",
+      "address": "Røyneberg gård",
+      "latitude": 58.9062878,
+      "longitude": 5.6697832,
+      "counterRaw": 3,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20250921",
+      "readingDate": "2025-09-21",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "5003": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "5003",
+      "fraction": "Glass/metall",
+      "address": "Condeepveien",
+      "latitude": 58.9188753,
+      "longitude": 5.7278527,
+      "counterRaw": 891,
+      "fillheightRaw": 2313,
+      "temperatureRaw": 11,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3185": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3185",
+      "fraction": "Papir",
+      "address": "Kongshaug",
+      "latitude": 58.8879828,
+      "longitude": 5.6523864,
+      "counterRaw": 539,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20251123",
+      "readingDate": "2025-11-23",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3196": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3196",
+      "fraction": "Rest-næring",
+      "address": "Sunde skole",
+      "latitude": 58.9620303,
+      "longitude": 5.6208329,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20220218",
+      "readingDate": "2022-02-18",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1926": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1926",
+      "fraction": "Bio",
+      "address": "Lervigbrygga - 1",
+      "latitude": 58.9656781,
+      "longitude": 5.7645674,
+      "counterRaw": 25,
+      "fillheightRaw": 0,
+      "temperatureRaw": 0,
+      "sourceDateRaw": "20241105",
+      "readingDate": "2024-11-05",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1215": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1215",
+      "fraction": "Papir",
+      "address": "Kristianlyst IV-1",
+      "latitude": 58.9350236,
+      "longitude": 5.7393698,
+      "counterRaw": 0,
+      "fillheightRaw": 2431,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20261215",
+      "readingDate": "2026-12-15",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "90": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "90",
+      "fraction": "Papir",
+      "address": "Bjønnbåsen 5",
+      "latitude": 58.8190349,
+      "longitude": 5.761892,
+      "counterRaw": 877,
+      "fillheightRaw": 0,
+      "temperatureRaw": 1,
+      "sourceDateRaw": "20261010",
+      "readingDate": "2026-10-10",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2711": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2711",
+      "fraction": "Papir",
+      "address": "Vaisenhusgate 2-Storhaug",
+      "latitude": 58.9677539,
+      "longitude": 5.7380238,
+      "counterRaw": 675,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260907",
+      "readingDate": "2026-09-07",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1476": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1476",
+      "fraction": "Papir",
+      "address": "Meto 2",
+      "latitude": 58.7342554,
+      "longitude": 5.6459715,
+      "counterRaw": 442,
+      "fillheightRaw": 2182,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "5048": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "5048",
+      "fraction": "Rest-næring",
+      "address": "Prekestolen fjellstue",
+      "latitude": 58.9911818,
+      "longitude": 6.1370616,
+      "counterRaw": 7,
+      "fillheightRaw": 2231,
+      "temperatureRaw": 11,
+      "sourceDateRaw": "20231104",
+      "readingDate": "2023-11-04",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2114": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2114",
+      "fraction": "Restavfall",
+      "address": "Myklebust - Sjøleik",
+      "latitude": 58.9465557,
+      "longitude": 5.5749133,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20261029",
+      "readingDate": "2026-10-29",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1110": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1110",
+      "fraction": "Restavfall",
+      "address": "Kjerrbergtunet",
+      "latitude": 58.885732,
+      "longitude": 5.675043,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260706",
+      "readingDate": "2026-07-06",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3276": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3276",
+      "fraction": "Bio",
+      "address": "Vannspeilet",
+      "latitude": 58.765685,
+      "longitude": 5.8603068,
+      "counterRaw": 946,
+      "fillheightRaw": 2430,
+      "temperatureRaw": 11,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "5267": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "5267",
+      "fraction": "Papir",
+      "address": "Olav Kyrres gate 2",
+      "latitude": 58.9682676,
+      "longitude": 5.7283589,
+      "counterRaw": 5,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20261109",
+      "readingDate": "2026-11-09",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4353": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4353",
+      "fraction": "Papir",
+      "address": "Eiganes alle",
+      "latitude": 58.9663293,
+      "longitude": 5.7105362,
+      "counterRaw": 13,
+      "fillheightRaw": 2431,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260714",
+      "readingDate": "2026-07-14",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4540": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4540",
+      "fraction": "Glass/metall",
+      "address": "Husene i skogen - Jåttå",
+      "latitude": 58.9145843,
+      "longitude": 5.7200031,
+      "counterRaw": 845,
+      "fillheightRaw": 2313,
+      "temperatureRaw": 9,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1329": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1329",
+      "fraction": "Restavfall",
+      "address": "Sentrumsgården-Klepp",
+      "latitude": 58.7754004,
+      "longitude": 5.6288467,
+      "counterRaw": 76,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20230424",
+      "readingDate": "2023-04-24",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1506": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1506",
+      "fraction": "Papir",
+      "address": "Vaisenhusgate 2-Storhaug",
+      "latitude": 58.9691416,
+      "longitude": 5.7446985,
+      "counterRaw": 0,
+      "fillheightRaw": 130,
+      "temperatureRaw": 37,
+      "sourceDateRaw": "20200620",
+      "readingDate": "2020-06-20",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2458": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2458",
+      "fraction": "Bio",
+      "address": "Gullringstien - 1",
+      "latitude": 58.8302123,
+      "longitude": 5.7313771,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20220912",
+      "readingDate": "2022-09-12",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3052": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3052",
+      "fraction": "Plast",
+      "address": "Miljøstasjon Sentrum(Randaberg)",
+      "latitude": 58.9984586,
+      "longitude": 5.6189712,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20230306",
+      "readingDate": "2023-03-06",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2679": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2679",
+      "fraction": "Bio",
+      "address": "Jåsund toppen 2",
+      "latitude": 58.9535603,
+      "longitude": 5.6013346,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260908",
+      "readingDate": "2026-09-08",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3985": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3985",
+      "fraction": "Rest-næring",
+      "address": "Jæren Lutherske Friskole",
+      "latitude": 58.7302687,
+      "longitude": 5.6640866,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20220307",
+      "readingDate": "2022-03-07",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4116": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4116",
+      "fraction": "Papir",
+      "address": "Sameiet Hovemarka II",
+      "latitude": 58.8352157,
+      "longitude": 5.7402212,
+      "counterRaw": 112,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20250822",
+      "readingDate": "2025-08-22",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1551": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1551",
+      "fraction": "Papir",
+      "address": "Saxemarka - 1",
+      "latitude": 58.9496971,
+      "longitude": 5.7211875,
+      "counterRaw": 1,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20251220",
+      "readingDate": "2025-12-20",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3826": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3826",
+      "fraction": "Rest-næring",
+      "address": "Vigrestad Barnehage",
+      "latitude": 58.5688087,
+      "longitude": 5.7030852,
+      "counterRaw": 961,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260707",
+      "readingDate": "2026-07-07",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1851": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1851",
+      "fraction": "Bio",
+      "address": "Konradhagen",
+      "latitude": 58.8197161,
+      "longitude": 5.7056747,
+      "counterRaw": 35,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20250306",
+      "readingDate": "2025-03-06",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2629": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2629",
+      "fraction": "Restavfall",
+      "address": "Frøylandsbakken 2",
+      "latitude": 58.7717081,
+      "longitude": 5.7313463,
+      "counterRaw": 451,
+      "fillheightRaw": 2430,
+      "temperatureRaw": 10,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3346": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3346",
+      "fraction": "Bio",
+      "address": "Anne Grimdalens vei - Stasjon 1",
+      "latitude": 58.8667232,
+      "longitude": 5.7359002,
+      "counterRaw": 601,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20251120",
+      "readingDate": "2025-11-20",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4089": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4089",
+      "fraction": "Restavfall",
+      "address": "Elvegaten-1",
+      "latitude": 58.8495966,
+      "longitude": 5.7392397,
+      "counterRaw": 4,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260729",
+      "readingDate": "2026-07-29",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "951": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "951",
+      "fraction": "Papir",
+      "address": "Hanapiren",
+      "latitude": 58.8558437,
+      "longitude": 5.7492847,
+      "counterRaw": 875,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20261108",
+      "readingDate": "2026-11-08",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3301": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3301",
+      "fraction": "Glass/metall",
+      "address": "Limberget - 1",
+      "latitude": 58.95737,
+      "longitude": 5.6931402,
+      "counterRaw": 3,
+      "fillheightRaw": 2270,
+      "temperatureRaw": 13,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4147": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4147",
+      "fraction": "Papir",
+      "address": "Elvegården Ålgård",
+      "latitude": 58.7659484,
+      "longitude": 5.851765,
+      "counterRaw": 337,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260317",
+      "readingDate": "2026-03-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "965": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "965",
+      "fraction": "Restavfall",
+      "address": "Hanapiren",
+      "latitude": 58.8558437,
+      "longitude": 5.7492847,
+      "counterRaw": 523,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260717",
+      "readingDate": "2026-07-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1289": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1289",
+      "fraction": "Papir",
+      "address": "Myklebust - Sjøleik",
+      "latitude": 58.9467013,
+      "longitude": 5.573632,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20241102",
+      "readingDate": "2024-11-02",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2131": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2131",
+      "fraction": "Restavfall",
+      "address": "Ugleveien - SiS Bolig",
+      "latitude": 58.954206,
+      "longitude": 5.6829587,
+      "counterRaw": 0,
+      "fillheightRaw": 2431,
+      "temperatureRaw": 1,
+      "sourceDateRaw": "20260718",
+      "readingDate": "2026-07-18",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4908": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4908",
+      "fraction": "Glass/metall",
+      "address": "Gauseltoppen",
+      "latitude": 58.9042417,
+      "longitude": 5.7205476,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20230325",
+      "readingDate": "2023-03-25",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3294": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3294",
+      "fraction": "Bio",
+      "address": "Olav Kyrresgate 2",
+      "latitude": 58.9704119,
+      "longitude": 5.7260992,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260517",
+      "readingDate": "2026-05-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3498": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3498",
+      "fraction": "Glass/metall",
+      "address": "Lervig Maritime",
+      "latitude": 58.9655255,
+      "longitude": 5.7620025,
+      "counterRaw": 977,
+      "fillheightRaw": 2268,
+      "temperatureRaw": 12,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1265": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1265",
+      "fraction": "Bio",
+      "address": "Myklebust - Sjøleik",
+      "latitude": 58.9478797,
+      "longitude": 5.5826615,
+      "counterRaw": 0,
+      "fillheightRaw": 2431,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20261218",
+      "readingDate": "2026-12-18",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4175": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4175",
+      "fraction": "Bio",
+      "address": "Langgata 17 - Vigrestad",
+      "latitude": 58.5712783,
+      "longitude": 5.6887796,
+      "counterRaw": 172,
+      "fillheightRaw": 2388,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3571": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3571",
+      "fraction": "Bio",
+      "address": "Skorpefjell 4 - Skorpo",
+      "latitude": 59.060477,
+      "longitude": 5.6990583,
+      "counterRaw": 250,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20240321",
+      "readingDate": "2024-03-21",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3471": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3471",
+      "fraction": "Rest-næring",
+      "address": "Bryne Ungdomsskole",
+      "latitude": 58.7334853,
+      "longitude": 5.6418799,
+      "counterRaw": 71,
+      "fillheightRaw": 1519,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20221207",
+      "readingDate": "2022-12-07",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3307": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3307",
+      "fraction": "Restavfall",
+      "address": "Limberget - 1",
+      "latitude": 58.95737,
+      "longitude": 5.6931402,
+      "counterRaw": 5,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260813",
+      "readingDate": "2026-08-13",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1460": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1460",
+      "fraction": "Glass/metall",
+      "address": "Nøtteveien",
+      "latitude": 58.8483483,
+      "longitude": 5.7543578,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260323",
+      "readingDate": "2026-03-23",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2803": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2803",
+      "fraction": "Restavfall",
+      "address": "Kanalgata 8",
+      "latitude": 58.8493279,
+      "longitude": 5.7321678,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20201125",
+      "readingDate": "2020-11-25",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4885": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4885",
+      "fraction": "Restavfall",
+      "address": "Myklebust - Sjøleik",
+      "latitude": 58.947167,
+      "longitude": 5.5780829,
+      "counterRaw": 1,
+      "fillheightRaw": 2431,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20230330",
+      "readingDate": "2023-03-30",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4110": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4110",
+      "fraction": "Papir",
+      "address": "Smietunet Kverneland",
+      "latitude": 58.7787714,
+      "longitude": 5.7221663,
+      "counterRaw": 11,
+      "fillheightRaw": 2179,
+      "temperatureRaw": 10,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3831": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3831",
+      "fraction": "Restavfall",
+      "address": "Prestaskjerstunet-Jåsund 3",
+      "latitude": 58.9544212,
+      "longitude": 5.6069261,
+      "counterRaw": 3,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260908",
+      "readingDate": "2026-09-08",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1237": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1237",
+      "fraction": "Papir",
+      "address": "Madlastokken",
+      "latitude": 58.9521982,
+      "longitude": 5.674108,
+      "counterRaw": 32,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20230809",
+      "readingDate": "2023-08-09",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4075": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4075",
+      "fraction": "Papir-næring",
+      "address": "Sola Sykehjem",
+      "latitude": 58.8861433,
+      "longitude": 5.6511377,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20240202",
+      "readingDate": "2024-02-02",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2435": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2435",
+      "fraction": "Bio",
+      "address": "Høvdingtunet 1A",
+      "latitude": 58.8293887,
+      "longitude": 5.7295814,
+      "counterRaw": 229,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20240110",
+      "readingDate": "2024-01-10",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3724": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3724",
+      "fraction": "Glass/metall",
+      "address": "Kristine Bonnevies Terrasse",
+      "latitude": 58.9319915,
+      "longitude": 5.6958346,
+      "counterRaw": 52,
+      "fillheightRaw": 2361,
+      "temperatureRaw": 10,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3006": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3006",
+      "fraction": "Restavfall",
+      "address": "Prestaskjerstunet-Jåsund 3",
+      "latitude": 58.9563158,
+      "longitude": 5.6057916,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20261008",
+      "readingDate": "2026-10-08",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1141": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1141",
+      "fraction": "Papir",
+      "address": "Skredbakka 1 v/garasje",
+      "latitude": 58.961897,
+      "longitude": 5.6160975,
+      "counterRaw": 842,
+      "fillheightRaw": 2179,
+      "temperatureRaw": 12,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3218": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3218",
+      "fraction": "Papir",
+      "address": "Vestre Goa - 1",
+      "latitude": 58.9855691,
+      "longitude": 5.6134729,
+      "counterRaw": 95,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20221227",
+      "readingDate": "2022-12-27",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1789": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1789",
+      "fraction": "Glass/metall",
+      "address": "Brusand sentrum",
+      "latitude": 58.5399213,
+      "longitude": 5.7491936,
+      "counterRaw": 1,
+      "fillheightRaw": 0,
+      "temperatureRaw": 0,
+      "sourceDateRaw": "20260724",
+      "readingDate": "2026-07-24",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "5164": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "5164",
+      "fraction": "Bio",
+      "address": "Sjøkanten",
+      "latitude": 58.9705924,
+      "longitude": 5.7552485,
+      "counterRaw": 553,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260713",
+      "readingDate": "2026-07-13",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3022": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3022",
+      "fraction": "Rest-vask",
+      "address": "Gamle Stavanger-Rosenbergbakken",
+      "latitude": 58.9708347,
+      "longitude": 5.7273417,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260708",
+      "readingDate": "2026-07-08",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2531": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2531",
+      "fraction": "Papir",
+      "address": "Grannesstubben",
+      "latitude": 58.85732,
+      "longitude": 5.7403017,
+      "counterRaw": 0,
+      "fillheightRaw": 696,
+      "temperatureRaw": 14,
+      "sourceDateRaw": "20210503",
+      "readingDate": "2021-05-03",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1503": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1503",
+      "fraction": "Glass/metall",
+      "address": "Prestaskjerstunet-Jåsund 3",
+      "latitude": 58.9544212,
+      "longitude": 5.6069261,
+      "counterRaw": 2,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260908",
+      "readingDate": "2026-09-08",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4143": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4143",
+      "fraction": "Papir",
+      "address": "Hinna Park Panorama",
+      "latitude": 58.9163489,
+      "longitude": 5.736703,
+      "counterRaw": 684,
+      "fillheightRaw": 2179,
+      "temperatureRaw": 13,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4953": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4953",
+      "fraction": "Rest-næring",
+      "address": "Midjordgata - Brodd",
+      "latitude": 58.9606287,
+      "longitude": 5.7548448,
+      "counterRaw": 48,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20230906",
+      "readingDate": "2023-09-06",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "175": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "175",
+      "fraction": "Papir-næring",
+      "address": "Sola Skole",
+      "latitude": 58.8992589,
+      "longitude": 5.6134928,
+      "counterRaw": 125,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20251114",
+      "readingDate": "2025-11-14",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "994": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "994",
+      "fraction": "Papir",
+      "address": "Borgen",
+      "latitude": 58.9743886,
+      "longitude": 5.7174399,
+      "counterRaw": 274,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20261019",
+      "readingDate": "2026-10-19",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "5058": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "5058",
+      "fraction": "Papir",
+      "address": "Moldberget - 72",
+      "latitude": 58.8344283,
+      "longitude": 5.7745117,
+      "counterRaw": 65,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260816",
+      "readingDate": "2026-08-16",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "5258": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "5258",
+      "fraction": "Restavfall",
+      "address": "Hjalmar Johansens gate",
+      "latitude": 58.9504019,
+      "longitude": 5.7264821,
+      "counterRaw": 1,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260219",
+      "readingDate": "2026-02-19",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "816": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "816",
+      "fraction": "Papir",
+      "address": "Cementen",
+      "latitude": 58.9656339,
+      "longitude": 5.7603048,
+      "counterRaw": 103,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260625",
+      "readingDate": "2026-06-25",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1397": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1397",
+      "fraction": "Rest-vask",
+      "address": "Gamle Stavanger-Rosenbergbakken",
+      "latitude": 58.9730936,
+      "longitude": 5.725808,
+      "counterRaw": 178,
+      "fillheightRaw": 364,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20230118",
+      "readingDate": "2023-01-18",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2723": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2723",
+      "fraction": "Rest-vask",
+      "address": "Vaisenhusgate 2-Storhaug",
+      "latitude": 58.9707377,
+      "longitude": 5.7485362,
+      "counterRaw": 0,
+      "fillheightRaw": 2431,
+      "temperatureRaw": 28,
+      "sourceDateRaw": "20240822",
+      "readingDate": "2024-08-22",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4203": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4203",
+      "fraction": "Glass/metall",
+      "address": "Gosenmyrå Studentboliger",
+      "latitude": 58.9390549,
+      "longitude": 5.6913488,
+      "counterRaw": 85,
+      "fillheightRaw": 2178,
+      "temperatureRaw": 12,
+      "sourceDateRaw": "20261217",
+      "readingDate": "2026-12-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3748": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3748",
+      "fraction": "Papir",
+      "address": "Gamle Stavanger-Rosenbergbakken",
+      "latitude": 58.9715854,
+      "longitude": 5.7253705,
+      "counterRaw": 189,
+      "fillheightRaw": 1676,
+      "temperatureRaw": 26,
+      "sourceDateRaw": "20260816",
+      "readingDate": "2026-08-16",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2522": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2522",
+      "fraction": "Papir",
+      "address": "Raunåkervegen",
+      "latitude": 58.6819422,
+      "longitude": 5.7707277,
+      "counterRaw": 348,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260707",
+      "readingDate": "2026-07-07",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4188": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4188",
+      "fraction": "Restavfall",
+      "address": "Krabbeviga 2  Jåsund",
+      "latitude": 58.9562887,
+      "longitude": 5.5976913,
+      "counterRaw": 8,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260713",
+      "readingDate": "2026-07-13",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1024": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1024",
+      "fraction": "Papir",
+      "address": "Lye Brl",
+      "latitude": 58.7323787,
+      "longitude": 5.7349183,
+      "counterRaw": 187,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260305",
+      "readingDate": "2026-03-05",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1357": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1357",
+      "fraction": "Glass/metall",
+      "address": "Soltun 3",
+      "latitude": 58.9473028,
+      "longitude": 5.7052706,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20250304",
+      "readingDate": "2025-03-04",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4871": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4871",
+      "fraction": "Bio",
+      "address": "Varaberg - Skadberg allé",
+      "latitude": 58.8776937,
+      "longitude": 5.6722216,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20220812",
+      "readingDate": "2022-08-12",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1352": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1352",
+      "fraction": "Papir-næring",
+      "address": "Kvernevik skole",
+      "latitude": 58.9673603,
+      "longitude": 5.6070546,
+      "counterRaw": 111,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260713",
+      "readingDate": "2026-07-13",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "1326": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "1326",
+      "fraction": "Papir-næring",
+      "address": "Roaldsøy skole",
+      "latitude": 58.9935976,
+      "longitude": 5.7638095,
+      "counterRaw": 0,
+      "fillheightRaw": 2430,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20221107",
+      "readingDate": "2022-11-07",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3746": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3746",
+      "fraction": "Bio",
+      "address": "Vaisenhusgate 2-Storhaug",
+      "latitude": 58.970252,
+      "longitude": 5.7503923,
+      "counterRaw": 0,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20201222",
+      "readingDate": "2020-12-22",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4161": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4161",
+      "fraction": "Rest-næring",
+      "address": "Plogfabrikkveien - Europris",
+      "latitude": 58.7856205,
+      "longitude": 5.7060655,
+      "counterRaw": 0,
+      "fillheightRaw": 943,
+      "temperatureRaw": 22,
+      "sourceDateRaw": "20221017",
+      "readingDate": "2022-10-17",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "2647": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "2647",
+      "fraction": "Papir",
+      "address": "Vestre Goa Psykiatriske",
+      "latitude": 58.9863747,
+      "longitude": 5.6163275,
+      "counterRaw": 15,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20251211",
+      "readingDate": "2025-12-11",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "4602": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "4602",
+      "fraction": "Papir",
+      "address": "Krabbeviga 2  Jåsund",
+      "latitude": 58.9562887,
+      "longitude": 5.5976913,
+      "counterRaw": 174,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20261104",
+      "readingDate": "2026-11-04",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ],
+  "3235": [
+    {
+      "snapshotBatchId": "20261222T121926Z_494a0d58",
+      "containerNumber": "3235",
+      "fraction": "Restavfall",
+      "address": "Kjerrberg Terrasse",
+      "latitude": 58.8858069,
+      "longitude": 5.6766917,
+      "counterRaw": 17,
+      "fillheightRaw": 0,
+      "temperatureRaw": null,
+      "sourceDateRaw": "20260611",
+      "readingDate": "2026-06-11",
+      "ingestedAtUtc": "2026-12-22T12:19:26Z"
+    }
+  ]
+}
