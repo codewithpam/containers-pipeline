@@ -1,0 +1,54 @@
+name: Refresh REN Container Data
+
+on:
+  schedule:
+    # Runs daily at 06:00 UTC (07:00/08:00 Stavanger time)
+    - cron: '0 6 * * *'
+  workflow_dispatch: # Enables manual "Run workflow" button in GitHub Actions
+
+permissions:
+  contents: write
+
+jobs:
+  update-demo-data:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Set up .NET 10
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Download latest REN GeoJSON from OpenCom
+        run: |
+          mkdir -p data/raw
+          curl -fL "https://opencom.no/dataset/8c10f9c2-d0f1-4ef6-91ac-9094acfe55f7/resource/482a4fdd-13c1-4289-9c69-2174f40d15c3/download/ren_nedgravde-containere.geojson" \
+            -o data/raw/ren_nedgravde-containere.geojson
+
+      - name: Run Python ingestion and rules engine
+        run: |
+          python scripts/ingest_geojson.py
+          python scripts/apply_rules.py
+
+      - name: Export demo JSON snapshots
+        run: python scripts/export_demo_json.py
+
+      - name: Commit and push updated snapshots if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/StavangerContainers.Ui/public/demo-data/containers.json src/StavangerContainers.Ui/public/demo-data/alerts.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: auto-refresh REN container snapshots"
+            git push
+          else
+            echo "No changes in container data."
+          fi

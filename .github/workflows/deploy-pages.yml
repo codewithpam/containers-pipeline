@@ -3,7 +3,9 @@ name: Deploy UI to GitHub Pages
 on:
   push:
     branches: [main]
-  workflow_dispatch:
+  workflow_run:
+    workflows: ["Refresh REN Container Data"]
+    types: [completed]
 
 permissions:
   contents: read
