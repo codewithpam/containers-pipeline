@@ -9,7 +9,17 @@ var dbPath = Path.GetFullPath(
 builder.Services.AddDbContext<ContainersDbContext>(options =>
     options.UseSqlite($"Data Source={dbPath}"));
 
+builder.Services.AddCors(options =>
+{
+    options.AddDefaultPolicy(policy =>
+        policy.WithOrigins("http://localhost:5173")
+              .AllowAnyHeader()
+              .AllowAnyMethod());
+});
+
 var app = builder.Build();
+
+app.UseCors();
 
 // Resident map feed (filterable by fraction or fillStatus)
 app.MapGet("/api/containers", async (
