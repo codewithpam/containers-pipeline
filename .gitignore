@@ -11,9 +11,9 @@ __pycache__/
 *.suo
 *.userosscrex
 *.sln.docstates
+.env
 
 # VS Code / IDE local settings (optional)
 .vscode/*
 !.vscode/launch.json
 !.vscode/tasks.json
-.env

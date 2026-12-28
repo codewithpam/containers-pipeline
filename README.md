@@ -1,6 +1,8 @@
 # REN Nedgravde Containere — Data Pipeline
 
-End-to-end pipeline and read API for Stavanger’s underground waste containers (`REN_Nedgravde containere`), supporting a resident status map and municipal triage.
+An end-to-end data pipeline and interactive geospatial dashboard for monitoring underground waste containers (`REN_Nedgravde containere`) in Stavanger, Norway. Built with **Python**, **.NET 10**, **SQLite**, **React**, **TypeScript**, and **Leaflet**, featuring a zero-backend static demo deployed on **GitHub Pages**.
+
+🔗 **Live Interactive Demo:** [codewithpam.github.io/containers-pipeline](https://codewithpam.github.io/containers-pipeline/)
 
 ## Architecture
 
@@ -9,38 +11,37 @@ End-to-end pipeline and read API for Stavanger’s underground waste containers 
   - `containers_latest` — current status, fill categories, and maintenance flags
   - `container_snapshots` — historical readings
 - **Serving API (.NET 10 + EF Core):** Minimal API in `src/StavangerContainers.Api` using `Microsoft.EntityFrameworkCore.Sqlite` (`10.0.x`).
+- **Frontend UI (React + Leaflet):** Interactive map with Kartverket address search, alert filters, and automatic fallback to static JSON snapshots (`public/demo-data/`).
+
+## Key Features
+
+- **Interactive Geospatial Map (Leaflet):** Visualizes Stavanger's underground waste containers color-coded by fill status and waste fraction.
+- **Address Search (Kartverket API):** Real-time Norwegian address lookup powered by Kartverket's open geocoding API to quickly locate nearby containers.
+- **Operational Alerts & Filtering:** Filter containers by waste fraction or fill status, and surface high-fill, temperature/lid anomaly, and offline/stale sensor alerts.
+- **Container Inspection & History:** Inspect individual container telemetry snapshots (fill height, temperature, counter readings, and timestamps).
+- **Dual-Mode Architecture (Live API + Static Snapshot):** Automatically switches between the local .NET 10 REST API during development and static JSON snapshots (`public/demo-data/`) for uninterrupted serverless hosting on GitHub Pages.
+
+## Tech Stack
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Frontend** | React, TypeScript, Vite, Leaflet, Kartverket Address API |
+| **Backend & Ingestion** | Python, .NET 10 (ASP.NET Core Minimal API), EF Core, C# |
+| **Storage** | SQLite (`containers.db`) |
+| **CI/CD & Hosting** | GitHub Actions (`deploy-pages.yml`), GitHub Pages |
 
 ## Project Structure
 
-- `data/raw/` — Immutable source GeoJSON snapshots (gitignored)
-- `data/processed/` — Staging tables
-- `data/exports/` — Task-specific exports (CSV, Parquet, GeoJSON)
-- `scripts/` — Ingestion, validation, rules (`apply_rules.py`), and export scripts
-- `src/StavangerContainers.Api/` — .NET 10 Web API
-
-## Source & Verified Snapshot Profile (2026-12-18)
-
-- **Source:** REN (`REN_Nedgravde containere`), GeoJSON `FeatureCollection` (`Point`, `CRS84` / WGS84 `[lon, lat]`), read-only raw drops in `data/raw/`.
-- **Geometry & IDs:** 3,280 features, 0 invalid geometries, 0 coordinate mismatches, 3,280 unique `CONTAINERNUMBER` values.
-- **Date range:** `20190723` to `20261218` (freshness vs. `2026-12-22`: 2,982 in 2–7d, 23 in 8–30d, 139 in 31–365d, 136 in >365d).
-- **Top fractions:** Restavfall (934), Papir (797), Bio (695), Glass/metall (278), Rest-næring (277), Papir-næring (199), Bio-næring (56), Rest-vask (23), Plast (18), Plast-næring (2).
-- **Sensors:** `TEMPERATURE` 0–78 across 469 records (~86% missing/non-numeric; verify scale and outliers); `FILLHEIGHT` 0–2,431 across 3,280 records (2,972 zeros / 90.6%, `p50=0.0`, `p90=0.0`, `p99=2,304.2`; units/zero-meaning still unconfirmed).
-
-## Rules Summary (`v1-initial`) & Known Outliers
-
-- **Fill statuses:** `zero_unverified`, `stale_offline`, `overflow_risk`, `high`, `medium`, `low`.
-- **Alerts:** 326 flagged containers (`lid_alert_flag` / `lid_alert_reason`).
-- **Known checks:** Container `4077` (78.0°C, fresh) and `2909` (48.0°C, stale).
-
-## Prerequisites
-
-- Python 3.x
-- [.NET 10 SDK](https://dotnet.microsoft.com/) (`10.0.x` LTS)
-
-## Running the Pipeline & API
-
-From the repository root (`containers-pipeline`):
-
-```powershell
-python .\scripts\ingest_geojson.py
-python .\scripts\apply_rules.py
+```text
+containers-pipeline/
+├── .github/workflows/
+│   └── deploy-pages.yml          # Automated GitHub Pages build & deployment
+├── scripts/
+│   ├── ingest_geojson.py         # GeoJSON ingestion into SQLite
+│   └── apply_rules.py            # v1-initial status & alert rules engine
+├── src/
+│   ├── StavangerContainers.Api/  # .NET 10 REST API & EF Core SQLite access
+│   └── StavangerContainers.Ui/   # React + TypeScript + Leaflet dashboard
+│       ├── public/demo-data/     # Static JSON snapshots for serverless demo mode
+│       └── src/api.ts            # API client with automatic demo-mode fallback
+└── README.md
