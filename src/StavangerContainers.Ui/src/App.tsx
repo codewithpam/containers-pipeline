@@ -54,6 +54,8 @@ const COPY: Record<
     unknownFraction: string;
     apiErrorPrefix: string;
     legendTitle: string;
+    showPanel: string;
+    hidePanel: string;
   }
 > = {
   en: {
@@ -86,6 +88,8 @@ const COPY: Record<
     unknownFraction: 'Unknown',
     apiErrorPrefix: 'Failed to load API data',
     legendTitle: 'Fill status',
+    showPanel: 'Show list ▲',
+    hidePanel: 'Full map ▼',
   },
   no: {
     searchPlaceholder: 'Adresse (f.eks. Nedre Stokkavei 11) eller ID...',
@@ -117,6 +121,8 @@ const COPY: Record<
     unknownFraction: 'Ukjent',
     apiErrorPrefix: 'Kunne ikke hente API-data',
     legendTitle: 'Fyllstatus',
+    showPanel: 'Vis liste ▲',
+    hidePanel: 'Fullt kart ▼',
   },
 };
 
@@ -158,13 +164,28 @@ function haversineMeters(lat1: number, lon1: number, lat2: number, lon2: number)
   return 2 * R * Math.asin(Math.sqrt(a));
 }
 
-function FlyToLocation({ target }: { target: FlyTarget | null }) {
+function MapController({
+  target,
+  panelCollapsed,
+}: {
+  target: FlyTarget | null;
+  panelCollapsed: boolean;
+}) {
   const map = useMap();
+
   useEffect(() => {
     if (target) {
       map.flyTo([target.lat, target.lon], target.zoom ?? 16, { duration: 0.7 });
     }
   }, [map, target]);
+
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      map.invalidateSize();
+    }, 150);
+    return () => clearTimeout(timer);
+  }, [map, panelCollapsed]);
+
   return null;
 }
 
@@ -187,6 +208,7 @@ export function App() {
   const [fraction, setFraction] = useState('');
   const [status, setStatus] = useState('');
   const [includeStale, setIncludeStale] = useState(false);
+  const [mobilePanelCollapsed, setMobilePanelCollapsed] = useState(false);
 
   const [addressQuery, setAddressQuery] = useState('');
   const [searchedHome, setSearchedHome] = useState<SearchedHome | null>(null);
@@ -203,6 +225,7 @@ export function App() {
   const [error, setError] = useState<string | null>(null);
 
   const markerRefs = useRef<Record<string, L.CircleMarker | null>>({});
+  const asideRef = useRef<HTMLElement | null>(null);
   const flySeq = useRef(0);
 
   useEffect(() => {
@@ -260,6 +283,7 @@ export function App() {
 
     const normalized = q.replace(/\b(leil\.?|apt\.?|h\d+|u\d+)\b/gi, '').trim();
     setSearchStatusKey('searching');
+    setMobilePanelCollapsed(false);
 
     try {
       const queries = [
@@ -294,6 +318,7 @@ export function App() {
         flySeq.current += 1;
         setFlyTarget({ lat, lon, zoom: 16, seq: flySeq.current });
         setSearchStatusKey(null);
+        asideRef.current?.scrollTo({ top: 0, behavior: 'smooth' });
         return;
       }
     } catch {
@@ -315,12 +340,15 @@ export function App() {
     flySeq.current += 1;
     setFlyTarget({ lat: fallbackLat, lon: fallbackLon, zoom: 15, seq: flySeq.current });
     setSearchStatusKey('noMatch');
+    asideRef.current?.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
   function selectContainer(pin: ContainerPin, shouldFly = true) {
     setSelectedContainer(pin);
     setHistoryLoading(true);
     setHistoryError(null);
+    setMobilePanelCollapsed(false);
+    asideRef.current?.scrollTo({ top: 0, behavior: 'smooth' });
 
     if (shouldFly) {
       flySeq.current += 1;
@@ -350,33 +378,10 @@ export function App() {
         : null;
 
   return (
-    <div
-      style={{
-        display: 'grid',
-        gridTemplateColumns: 'minmax(0, 2fr) minmax(320px, 1fr)',
-        height: '100vh',
-        fontFamily: 'system-ui, sans-serif',
-      }}
-    >
-      <div style={{ position: 'relative', minWidth: 0 }}>
-        <div
-          style={{
-            position: 'absolute',
-            zIndex: 1000,
-            top: 12,
-            left: 54,
-            right: 12,
-            background: '#fff',
-            padding: 10,
-            borderRadius: 8,
-            display: 'flex',
-            flexWrap: 'wrap',
-            gap: 8,
-            alignItems: 'center',
-            boxShadow: '0 2px 8px rgba(0,0,0,0.18)',
-          }}
-        >
-          <form onSubmit={handleAddressSearch} style={{ display: 'flex', gap: 6, flex: '1 1 260px' }}>
+    <div className={`app-layout${mobilePanelCollapsed ? ' panel-collapsed' : ''}`}>
+      <div className="map-pane">
+        <div className="top-toolbar">
+          <form onSubmit={handleAddressSearch} style={{ display: 'flex', gap: 6, flex: '1 1 210px' }}>
             <input
               type="text"
               value={addressQuery}
@@ -389,7 +394,7 @@ export function App() {
                 }
               }}
               placeholder={t.searchPlaceholder}
-              style={{ padding: '5px 8px', flex: 1, minWidth: 180 }}
+              style={{ padding: '5px 8px', flex: 1, minWidth: 130 }}
             />
             <button type="submit">{t.findNearest}</button>
           </form>
@@ -420,7 +425,12 @@ export function App() {
           <div
             role="group"
             aria-label="Language"
-            style={{ display: 'inline-flex', border: '1px solid #cbd5e1', borderRadius: 6, overflow: 'hidden' }}
+            style={{
+              display: 'inline-flex',
+              border: '1px solid #cbd5e1',
+              borderRadius: 6,
+              overflow: 'hidden',
+            }}
           >
             <button
               type="button"
@@ -454,7 +464,7 @@ export function App() {
         </div>
 
         <MapContainer center={[58.97, 5.73]} zoom={12} style={{ height: '100%', width: '100%' }}>
-          <FlyToLocation target={flyTarget} />
+          <MapController target={flyTarget} panelCollapsed={mobilePanelCollapsed} />
           <TileLayer
             attribution="&copy; OpenStreetMap contributors"
             url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
@@ -505,21 +515,7 @@ export function App() {
           })}
         </MapContainer>
 
-        <div
-          style={{
-            position: 'absolute',
-            zIndex: 1000,
-            bottom: 24,
-            left: 12,
-            background: 'rgba(255, 255, 255, 0.95)',
-            padding: '8px 10px',
-            borderRadius: 8,
-            fontSize: 12,
-            boxShadow: '0 2px 8px rgba(0,0,0,0.18)',
-            display: 'grid',
-            gap: 4,
-          }}
-        >
+        <div className="map-legend">
           <strong>{t.legendTitle}</strong>
           {Object.keys(STATUS_LABELS).map((key) => (
             <div key={key} style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
@@ -538,141 +534,165 @@ export function App() {
         </div>
       </div>
 
-      <aside style={{ padding: 14, overflowY: 'auto', borderLeft: '1px solid #e5e7eb', background: '#fafafa' }}>
-        {searchStatusText && <p style={{ fontSize: 12, color: '#475569', marginTop: 0 }}>{searchStatusText}</p>}
-
-        {searchAnchor && (
-          <div
-            style={{
-              marginBottom: 14,
-              padding: 10,
-              background: '#fff',
-              borderRadius: 8,
-              border: '1px solid #cbd5e1',
-            }}
+      <aside ref={asideRef} className="side-panel">
+        <div
+          style={{
+            display: 'flex',
+            justifyContent: 'space-between',
+            alignItems: 'center',
+            gap: 8,
+            marginBottom: mobilePanelCollapsed ? 0 : 8,
+          }}
+        >
+          <h2 style={{ margin: 0, fontSize: 17 }}>
+            {t.alertsTitle} ({alerts.length})
+          </h2>
+          <button
+            type="button"
+            className="mobile-panel-toggle"
+            onClick={() => setMobilePanelCollapsed((v) => !v)}
           >
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
-              <strong style={{ fontSize: 13 }}>
-                {t.nearestTo} {searchAnchor.label}
-              </strong>
-              <button
-                type="button"
-                onClick={() => {
-                  setSearchedHome(null);
-                  setSearchAnchor(null);
-                  setSearchStatusKey(null);
-                  setAddressQuery('');
+            {mobilePanelCollapsed ? t.showPanel : t.hidePanel}
+          </button>
+        </div>
+
+        {!mobilePanelCollapsed && (
+          <>
+            {searchStatusText && (
+              <p style={{ fontSize: 12, color: '#475569', marginTop: 0 }}>{searchStatusText}</p>
+            )}
+
+            {searchAnchor && (
+              <div
+                style={{
+                  marginBottom: 14,
+                  padding: 10,
+                  background: '#fff',
+                  borderRadius: 8,
+                  border: '1px solid #cbd5e1',
                 }}
               >
-                {t.clear}
-              </button>
-            </div>
-            <p style={{ fontSize: 12, color: '#475569', margin: '6px 0 8px' }}>{t.sharedPointNote}</p>
-            <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gap: 6 }}>
-              {nearestContainers.map((c) => (
-                <li
-                  key={c.containerNumber}
-                  onClick={() => selectContainer(c, true)}
-                  style={{
-                    fontSize: 12,
-                    padding: 6,
-                    background: '#f8fafc',
-                    borderRadius: 4,
-                    border: '1px solid #e2e8f0',
-                    cursor: 'pointer',
-                  }}
-                >
-                  <strong>{c.distanceMeters} m</strong> · <strong>{c.fraction}</strong> (#{c.containerNumber})
-                  <div style={{ color: '#475569' }}>
-                    {c.address ?? t.noAddress} · {formatStatusLabel(c.fillStatus, lang)}
-                  </div>
-                </li>
-              ))}
-            </ul>
-          </div>
-        )}
-
-        {selectedContainer && (
-          <div
-            style={{
-              marginBottom: 16,
-              padding: 10,
-              background: '#eff6ff',
-              borderRadius: 8,
-              border: '1px solid #93c5fd',
-            }}
-          >
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-              <strong>
-                {t.selectedPrefix} #{selectedContainer.containerNumber}
-              </strong>
-              <button type="button" onClick={() => setSelectedContainer(null)}>
-                {t.close}
-              </button>
-            </div>
-            <div style={{ fontSize: 12, color: '#1e3a8a', marginTop: 4 }}>
-              {selectedContainer.fraction} · {selectedContainer.address ?? t.noAddress}
-            </div>
-            <p style={{ fontSize: 11, color: '#475569', margin: '6px 0' }}>{t.historyCaveat}</p>
-            {historyLoading && <div style={{ fontSize: 12 }}>{t.loadingHistory}</div>}
-            {historyError && <div style={{ fontSize: 12, color: '#b91c1c' }}>{historyError}</div>}
-            {!historyLoading &&
-              history.map((h) => (
-                <div
-                  key={h.snapshotBatchId}
-                  style={{ fontSize: 12, padding: '4px 0', borderTop: '1px solid #bfdbfe' }}
-                >
-                  <strong>{h.readingDate ?? 'n/a'}</strong> · {t.batch} {h.snapshotBatchId}
-                  <div>
-                    fillRaw: {h.fillheightRaw ?? '–'} · tempRaw: {h.temperatureRaw ?? '–'} · counter:{' '}
-                    {h.counterRaw ?? '–'}
-                  </div>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
+                  <strong style={{ fontSize: 13 }}>
+                    {t.nearestTo} {searchAnchor.label}
+                  </strong>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setSearchedHome(null);
+                      setSearchAnchor(null);
+                      setSearchStatusKey(null);
+                      setAddressQuery('');
+                    }}
+                  >
+                    {t.clear}
+                  </button>
                 </div>
-              ))}
-          </div>
-        )}
+                <p style={{ fontSize: 12, color: '#475569', margin: '6px 0 8px' }}>{t.sharedPointNote}</p>
+                <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gap: 6 }}>
+                  {nearestContainers.map((c) => (
+                    <li
+                      key={c.containerNumber}
+                      onClick={() => selectContainer(c, true)}
+                      style={{
+                        fontSize: 12,
+                        padding: 6,
+                        background: '#f8fafc',
+                        borderRadius: 4,
+                        border: '1px solid #e2e8f0',
+                        cursor: 'pointer',
+                      }}
+                    >
+                      <strong>{c.distanceMeters} m</strong> · <strong>{c.fraction}</strong> (#{c.containerNumber})
+                      <div style={{ color: '#475569' }}>
+                        {c.address ?? t.noAddress} · {formatStatusLabel(c.fillStatus, lang)}
+                      </div>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
 
-        <h2 style={{ marginTop: 0, fontSize: 18 }}>
-          {t.alertsTitle} ({alerts.length})
-        </h2>
-        <label style={{ display: 'flex', gap: 6, alignItems: 'center', marginBottom: 10, fontSize: 13 }}>
-          <input
-            type="checkbox"
-            checked={includeStale}
-            onChange={(e) => setIncludeStale(e.target.checked)}
-          />
-          {t.includeStale}
-        </label>
-
-        {error && <p style={{ color: '#b91c1c', fontSize: 13 }}>{error}</p>}
-
-        <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gap: 8 }}>
-          {alerts.map((a) => {
-            const active = selectedContainer?.containerNumber === a.containerNumber;
-            return (
-              <li
-                key={a.containerNumber}
-                onClick={() => selectContainer(a, true)}
+            {selectedContainer && (
+              <div
                 style={{
-                  border: active ? '2px solid #2563eb' : '1px solid #e5e7eb',
-                  borderRadius: 6,
-                  padding: 8,
-                  cursor: 'pointer',
-                  background: active ? '#eff6ff' : '#fff',
+                  marginBottom: 16,
+                  padding: 10,
+                  background: '#eff6ff',
+                  borderRadius: 8,
+                  border: '1px solid #93c5fd',
                 }}
               >
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
                   <strong>
-                    #{a.containerNumber} · {a.fraction} · {a.temperatureRaw ?? '–'}°C
+                    {t.selectedPrefix} #{selectedContainer.containerNumber}
                   </strong>
-                  <span style={{ fontSize: 11, color: '#2563eb' }}>{t.inspect}</span>
+                  <button type="button" onClick={() => setSelectedContainer(null)}>
+                    {t.close}
+                  </button>
                 </div>
-                <div style={{ fontSize: 12, color: '#475569' }}>{a.address ?? t.noAddress}</div>
-                <div style={{ fontSize: 12, color: '#991b1b' }}>{a.lidAlertReason}</div>
-              </li>
-            );
-          })}
-        </ul>
+                <div style={{ fontSize: 12, color: '#1e3a8a', marginTop: 4 }}>
+                  {selectedContainer.fraction} · {selectedContainer.address ?? t.noAddress}
+                </div>
+                <p style={{ fontSize: 11, color: '#475569', margin: '6px 0' }}>{t.historyCaveat}</p>
+                {historyLoading && <div style={{ fontSize: 12 }}>{t.loadingHistory}</div>}
+                {historyError && <div style={{ fontSize: 12, color: '#b91c1c' }}>{historyError}</div>}
+                {!historyLoading &&
+                  history.map((h) => (
+                    <div
+                      key={h.snapshotBatchId}
+                      style={{ fontSize: 12, padding: '4px 0', borderTop: '1px solid #bfdbfe' }}
+                    >
+                      <strong>{h.readingDate ?? 'n/a'}</strong> · {t.batch} {h.snapshotBatchId}
+                      <div>
+                        fillRaw: {h.fillheightRaw ?? '–'} · tempRaw: {h.temperatureRaw ?? '–'} · counter:{' '}
+                        {h.counterRaw ?? '–'}
+                      </div>
+                    </div>
+                  ))}
+              </div>
+            )}
+
+            <label style={{ display: 'flex', gap: 6, alignItems: 'center', marginBottom: 10, fontSize: 13 }}>
+              <input
+                type="checkbox"
+                checked={includeStale}
+                onChange={(e) => setIncludeStale(e.target.checked)}
+              />
+              {t.includeStale}
+            </label>
+
+            {error && <p style={{ color: '#b91c1c', fontSize: 13 }}>{error}</p>}
+
+            <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gap: 8 }}>
+              {alerts.map((a) => {
+                const active = selectedContainer?.containerNumber === a.containerNumber;
+                return (
+                  <li
+                    key={a.containerNumber}
+                    onClick={() => selectContainer(a, true)}
+                    style={{
+                      border: active ? '2px solid #2563eb' : '1px solid #e5e7eb',
+                      borderRadius: 6,
+                      padding: 8,
+                      cursor: 'pointer',
+                      background: active ? '#eff6ff' : '#fff',
+                    }}
+                  >
+                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                      <strong>
+                        #{a.containerNumber} · {a.fraction} · {a.temperatureRaw ?? '–'}°C
+                      </strong>
+                      <span style={{ fontSize: 11, color: '#2563eb' }}>{t.inspect}</span>
+                    </div>
+                    <div style={{ fontSize: 12, color: '#475569' }}>{a.address ?? t.noAddress}</div>
+                    <div style={{ fontSize: 12, color: '#991b1b' }}>{a.lidAlertReason}</div>
+                  </li>
+                );
+              })}
+            </ul>
+          </>
+        )}
       </aside>
     </div>
   );
