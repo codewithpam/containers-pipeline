@@ -31,7 +31,7 @@ jobs:
         run: |
           mkdir -p data/raw
           curl -fL "https://opencom.no/dataset/8c10f9c2-d0f1-4ef6-91ac-9094acfe55f7/resource/482a4fdd-13c1-4289-9c69-2174f40d15c3/download/ren_nedgravde-containere.geojson" \
-            -o data/raw/ren_nedgravde-containere.geojson
+            -o data/raw/Nedgravde_containere.geojson
 
       - name: Run Python ingestion and rules engine
         run: |
